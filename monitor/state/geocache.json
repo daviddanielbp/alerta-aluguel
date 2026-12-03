@@ -1522,6 +1522,21 @@
   "ddd": "61",
   "siafi": "9701"
  },
+ "cep:71697059": {
+  "cep": "71697-059",
+  "logradouro": "Quadra 2 Conjunto 10",
+  "complemento": "",
+  "unidade": "",
+  "bairro": "São Bartolomeu (São Sebastião)",
+  "localidade": "Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "regiao": "Centro-Oeste",
+  "ibge": "5300108",
+  "gia": "",
+  "ddd": "61",
+  "siafi": "9701"
+ },
  "cep:71697061": {
   "cep": "71697-061",
   "logradouro": "Quadra 2 Conjunto 11",
