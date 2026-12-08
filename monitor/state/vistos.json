@@ -26,7 +26,7 @@
   },
   "ss_jb_a": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-07"
+   "ultimo_sucesso": "2026-12-08"
   },
   "ss_jb_b": {
    "primeiro_sucesso": "2026-09-25",
@@ -747,7 +747,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Adaptador De Lente Canon LA-DC58B",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/acessorios-para-cameras-e-filmadoras/lente-canon-grande-angular-wc-dc58n-0-7x-1556816122": {
    "area_m2": null,
@@ -768,7 +768,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "LENTE Canon Grande Angular WC-DC58N 0.7X",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/acessorios-para-cameras-e-filmadoras/tc-dc58n-1-75x-1556816751": {
    "area_m2": null,
@@ -789,7 +789,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "TC-DC58N 1.75X",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/artigos-infantis/maternidade-e-bebes/cadeirinha-cosco-kids-tour-1551237985": {
    "area_m2": null,
@@ -831,7 +831,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Carrinho de bebê coscokids 15 kilos ",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/artigos-infantis/maternidade-e-bebes/carrinho-de-bebe-passeio-1555541005": {
    "area_m2": null,
@@ -978,7 +978,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Casio Relógio G-Shock GR-8900A",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/bijouteria-relogios-e-acessorios/cordao-de-prata-1554691366": {
    "area_m2": null,
@@ -1125,7 +1125,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Freezer",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/eletro/geladeiras-e-freezers/frizer-esmalte-1556774410": {
    "area_m2": null,
@@ -1146,7 +1146,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Frizer esmalte",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/eletro/maquinas-de-lavar-e-secadoras/maquina-de-lavar-brastemp-1557306653": {
    "area_m2": null,
@@ -1189,6 +1189,11 @@
      "de": 900,
      "em": "2026-12-04",
      "para": 850
+    },
+    {
+     "de": 850,
+     "em": "2026-12-08",
+     "para": 800
     }
    ],
    "chaves": [
@@ -1200,14 +1205,14 @@
    "fuzzy": null,
    "link": "https://df.olx.com.br/distrito-federal-e-regiao/eletro/maquinas-de-lavar-e-secadoras/maquina-de-lavar-electrolux-11kg-muito-conservada-1557069361",
    "notificado": true,
-   "preco": 850,
+   "preco": 800,
    "preco_inicial": 950,
    "primeiro_visto": "2026-11-30",
    "quartos": null,
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Máquina de Lavar Electrolux 11kg - Muito Conservada!",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/esportes-e-lazer/academia-e-exercicios/vende-se-plataforma-vibratoria-profissional-turbo-seminova-1552034424": {
    "area_m2": null,
@@ -1491,7 +1496,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Aluga_se ap de um quarto ",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-ap-na-estrutural-1549427406": {
    "area_m2": null,
@@ -4211,7 +4216,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Alugo casa no Vila Nova ?",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-parte-de-cima-1543210070": {
    "area_m2": null,
@@ -8592,7 +8597,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Casa de 2 qtos novinha",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-de-2-quartos-para-aluguel-em-sao-francisco-r-700-00-1541659943": {
    "area_m2": 50,
@@ -8874,7 +8879,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "CASA PARA ALUGUEL NO RESIDENCIAL DO BOSQUE",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-para-locacao-quadra-301-setor-residencial-oeste-sao-sebastiao-df-valor-do-aluguel-1555552917": {
    "area_m2": 70,
@@ -9915,7 +9920,7 @@
    "regiao": "Jardim Botânico",
    "site": "OLX",
    "titulo": "Quadra 10 rua i casa 5 ",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/quarto-com-banheiro-em-taguatinga-valor-incluso-agua-luz-e-wi-fi-1551661545": {
    "area_m2": null,
@@ -10430,7 +10435,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Pc semi gamer",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/informatica/monitores/monitor-philips-de-15-6-polegadas-1558791913": {
    "area_m2": null,
@@ -10451,7 +10456,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Monitor Philips de 15.6 polegadas",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/informatica/perifericos-de-computador/teclado-gamer-hp-gk1100-com-iluminacao-led-funcionando-perfeitamente-1554494251": {
    "area_m2": null,
@@ -10493,7 +10498,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Rx 6500 xt",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/materiais-de-construcao/cubas-e-pias/pia-de-banheiro-1552126057": {
    "area_m2": null,
@@ -10535,7 +10540,7 @@
    "regiao": "Jardim Botânico",
    "site": "OLX",
    "titulo": "Andaimes jardim botânico Brasília",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/materiais-de-construcao/fundacao-e-estrutura/escoramentos-eucalipto-tabua-sarrafos-1551722118": {
    "area_m2": null,
@@ -10640,7 +10645,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Mesa de jantar com base preta",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/moveis/sofas-e-poltronas/sofa-grande-d33-e-tapete-felpudo-negociavel-1550645651": {
    "area_m2": null,
@@ -10724,7 +10729,7 @@
    "regiao": "Jardim Botânico",
    "site": "OLX",
    "titulo": "JARDIM ZEN - DECORATIVO E RELAXANTE (21,5x16,5 cm)",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/tvs-e-video/tvs/tv-smart-1556180619": {
    "area_m2": null,
