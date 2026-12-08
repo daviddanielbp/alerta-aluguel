@@ -30,7 +30,7 @@
   },
   "ss_jb_b": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-07"
+   "ultimo_sucesso": "2026-12-08"
   },
   "zap_vivareal": {
    "primeiro_sucesso": "2026-09-25",
@@ -7604,7 +7604,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Apartamento para aluguel, 2 quartos, Centro (São Sebastião) - Brasília/DF",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-aluguel-de-1-quarto-1-andar-1531853032": {
    "area_m2": 65,
@@ -8882,7 +8882,8 @@
    "chaves": [
     "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-para-locacao-quadra-301-setor-residencial-oeste-sao-sebastiao-df-valor-do-aluguel-1555552917",
     "id:olx:1555552917",
-    "zap:2924155464"
+    "zap:2924155464",
+    "id:zap:2924155464"
    ],
    "data_publicacao": "2026-11-24",
    "dist_terminal_km": 2.15,
@@ -8896,7 +8897,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "CASA PARA LOCAÇÃO  QUADRA 301 | SETOR RESIDENCIAL OESTE  SÃO SEBASTIÃO/DF Valor do aluguel",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-qsc-19-1539273459": {
    "area_m2": null,
@@ -14522,7 +14523,7 @@
    "regiao": "São Sebastião",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em São Sebastião",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "url:quintoandar.com.br/imovel/895683804": {
    "area_m2": 46,
@@ -15673,7 +15674,7 @@
    "regiao": "São Sebastião",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "zap:2916191879": {
    "area_m2": 40,
@@ -15994,7 +15995,7 @@
    "regiao": "São Sebastião",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "zap:2922493357": {
    "area_m2": 63,
@@ -16459,7 +16460,7 @@
    "regiao": "São Sebastião",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-07"
+   "ultimo_visto": "2026-12-08"
   },
   "zap:2926227147": {
    "area_m2": 55,
