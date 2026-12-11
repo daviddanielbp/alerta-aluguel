@@ -2,7 +2,7 @@
  "coletores": {
   "chaves_mercadolivre": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-09"
+   "ultimo_sucesso": "2026-12-10"
   },
   "dfimoveis": {
    "primeiro_sucesso": "2026-09-25",
@@ -14,7 +14,7 @@
   },
   "olx": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-09"
+   "ultimo_sucesso": "2026-12-10"
   },
   "outros": {
    "primeiro_sucesso": "2026-09-25",
@@ -22,7 +22,7 @@
   },
   "quintoandar": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-09"
+   "ultimo_sucesso": "2026-12-10"
   },
   "ss_jb_a": {
    "primeiro_sucesso": "2026-09-25",
@@ -34,7 +34,7 @@
   },
   "zap_vivareal": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-09"
+   "ultimo_sucesso": "2026-12-10"
   }
  },
  "itens": {
@@ -137,7 +137,7 @@
    "regiao": "Vicente Pires",
    "site": "Chaves na Mão",
    "titulo": "Apartamento para Aluguel - Colônia Agrícola Samambaia, 1 Quarto,  20 m² - Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-riacho-fundo-i-52m2-rs1160/id-37526391": {
    "area_m2": null,
@@ -177,7 +177,7 @@
    "regiao": "Riacho Fundo",
    "site": "Chaves na Mão",
    "titulo": "Apartamento para Aluguel - Riacho Fundo II, 1 Quarto,  40 m² - Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-taguatinga-26m2-rs1000/id-48129673": {
    "area_m2": null,
@@ -197,7 +197,7 @@
    "regiao": "Taguatinga",
    "site": "Chaves na Mão",
    "titulo": "Apartamento para Aluguel - Taguatinga, 1 Quarto,  26 m² - Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-taguatinga-28m2-rs1150/id-37390718": {
    "area_m2": null,
@@ -217,7 +217,7 @@
    "regiao": "Taguatinga",
    "site": "Chaves na Mão",
    "titulo": "Apartamento para Aluguel - Taguatinga, 1 Quarto,  28 m² - Brasília",
-   "ultimo_visto": "2026-12-04"
+   "ultimo_visto": "2026-12-10"
   },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-taguatinga-30m2-rs1150/id-49540925": {
    "area_m2": null,
@@ -238,6 +238,26 @@
    "site": "Chaves na Mão",
    "titulo": "Apartamento para Aluguel - Taguatinga, 1 Quarto,  30 m² - Brasília",
    "ultimo_visto": "2026-12-09"
+  },
+  "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-taguatinga-60m2-rs1040/id-48663731": {
+   "area_m2": null,
+   "bairro": "Taguatinga",
+   "chaves": [
+    "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-taguatinga-60m2-rs1040/id-48663731"
+   ],
+   "data_publicacao": "2026-11-08",
+   "dist_terminal_km": null,
+   "fuzzy": null,
+   "link": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-taguatinga-60m2-RS1040/id-48663731/",
+   "notificado": true,
+   "preco": 1040,
+   "preco_inicial": 1040,
+   "primeiro_visto": "2026-12-10",
+   "quartos": 1,
+   "regiao": "Taguatinga",
+   "site": "Chaves na Mão",
+   "titulo": "Apartamento para Aluguel - Taguatinga, 1 Quarto,  60 m² - Brasília",
+   "ultimo_visto": "2026-12-10"
   },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-df-brasilia-taguatinga-60m2-rs1070/id-48663731": {
    "area_m2": null,
@@ -297,7 +317,7 @@
    "regiao": "Riacho Fundo",
    "site": "Chaves na Mão",
    "titulo": "Apartamento para Aluguel - Riacho Fundo II, 2 Quartos,  50 m² - Brasília",
-   "ultimo_visto": "2026-12-08"
+   "ultimo_visto": "2026-12-10"
   },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-df-brasilia-riacho-fundo-ii-50m2-rs1150/id-49234642": {
    "area_m2": null,
@@ -357,7 +377,7 @@
    "regiao": "Sobradinho",
    "site": "Chaves na Mão",
    "titulo": "Apartamento com dois quartos no setor de expansão econômico de Sobradinho",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:chavesnamao.com.br/imovel/casa-para-alugar-1-quarto-com-garagem-df-brasilia-taguatinga-45m2-rs1130/id-48483095": {
    "area_m2": null,
@@ -397,7 +417,7 @@
    "regiao": "Vicente Pires",
    "site": "Chaves na Mão",
    "titulo": "Casa para Aluguel - Vicente Pires I, 1 Quarto,  30 m² - Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:chavesnamao.com.br/imovel/casa-para-alugar-1-quarto-df-brasilia-riacho-fundo-ii-60m2-rs816/id-46744395": {
    "area_m2": null,
@@ -417,7 +437,7 @@
    "regiao": "Riacho Fundo",
    "site": "Chaves na Mão",
    "titulo": "Casa para Aluguel - Riacho Fundo II, 1 Quarto,  60 m² - Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:chavesnamao.com.br/imovel/casa-para-alugar-1-quarto-df-brasilia-riacho-fundo-ii-60m2-rs830/id-46744395": {
    "area_m2": null,
@@ -484,7 +504,7 @@
    "regiao": "Riacho Fundo",
    "site": "Lugar Certo",
    "titulo": "Apartamento para Locação em Brasília, Riacho Fundo I, 1 dormitório, 1 banheiro",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:correiobraziliense.lugarcerto.com.br/imovel/apartamento-1-quarto-setor-placa-da-mercedes-nucleo-bandeirante-45m2-aluguel-rs750-id-347420020": {
    "area_m2": 45,
@@ -626,7 +646,7 @@
    "regiao": "Riacho Fundo",
    "site": "Lugar Certo",
    "titulo": "Apartamento para Locação em Brasília, Riacho Fundo I, 2 dormitórios, 1 banheiro",
-   "ultimo_visto": "2026-12-08"
+   "ultimo_visto": "2026-12-10"
   },
   "url:correiobraziliense.lugarcerto.com.br/imovel/apartamento-2-quartos-setor-placa-da-mercedes-nucleo-bandeirante-60m2-aluguel-rs600-id-348474724": {
    "area_m2": 60,
@@ -1279,7 +1299,7 @@
    "regiao": "Águas Claras",
    "site": "OLX",
    "titulo": "1 QUARTO / AREAL - ÁGUAS CLARAS  ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/1-quarto-condominio-entre-lagos-itapoa-1553384905": {
    "area_m2": 55,
@@ -1299,7 +1319,7 @@
    "regiao": "Sobradinho",
    "site": "OLX",
    "titulo": "1 QUARTO -  Condomínio Entre Lagos - Itapoã",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/2-quartos-rua-4-de-vicente-pires-subsolo-1524440748": {
    "area_m2": 48,
@@ -1319,7 +1339,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "2 quartos rua 4 de Vicente Pires subsolo ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/ade-aguas-claras-r-950-00-2-quartos-terreo-ventilado-1551400994": {
    "area_m2": 61,
@@ -1380,7 +1400,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "ALUGA APT DE 1 QUARTO COM VARANDA RUA 8 VICENTE PIRES",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-apt-seguro-1546231341": {
    "area_m2": 40,
@@ -1480,7 +1500,7 @@
    "regiao": "Park Way",
    "site": "OLX",
    "titulo": "Aluga-se Ap de 2 quartos cozinha americana água e energia já incluso ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-ap-de-um-quarto-1552158223": {
    "area_m2": 48,
@@ -1687,7 +1707,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Aluga-se apartamento ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamento-2-quartos-em-vicente-pires-predio-com-elevador-rua-4a-rua-03-1547523322": {
    "area_m2": 40,
@@ -1808,7 +1828,7 @@
    "regiao": "Águas Claras",
    "site": "OLX",
    "titulo": "Aluga-se apartamento de 01 quarto na QS 11 - Areal",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamento-de-1-quarto-leia-o-anuncio-com-atencao-antes-de-entrar-em-contato-1546840439": {
    "area_m2": null,
@@ -1953,7 +1973,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Aluga-se apartamento, localizado na qnm 40 da MNORTE.( Por favor,leia o anúncio!)",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamento-no-itapoa-parque-1530082052": {
    "area_m2": null,
@@ -2093,7 +2113,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "ALUGA-SE APARTAMENTO - PARANOÁ PARQUE/DF",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamento-setor-oeste-estrutural-1556524702": {
    "area_m2": null,
@@ -2133,7 +2153,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "ALUGA-SE APARTAMENTO VICENTE PIRES ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamentos-de-1-e-2-quartos-em-vicente-pires-localizacao-privilegiada-1540972825": {
    "area_m2": null,
@@ -2173,7 +2193,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "Aluga-se apartamentos de 1 e 2 quartos em Vicente Pires. Localização privilegiada",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apt-1554026428": {
    "area_m2": null,
@@ -2443,7 +2463,7 @@
    "regiao": "Águas Claras",
    "site": "OLX",
    "titulo": "Aluga-se casa de 1 quarto na QS 11 - Areal",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-na-26-de-setembro-1523715593": {
    "area_m2": null,
@@ -2483,7 +2503,7 @@
    "regiao": "Águas Claras",
    "site": "OLX",
    "titulo": "Aluga-se casa na Qs 11 - Areal",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-na-qs-11-areal-1532536269": {
    "area_m2": null,
@@ -2503,7 +2523,7 @@
    "regiao": "Águas Claras",
    "site": "OLX",
    "titulo": "Aluga-se casa na QS 11 -Areal",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-na-quadra-14-do-paranoa-1539714229": {
    "area_m2": null,
@@ -2847,7 +2867,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Alugo Apart. De 2 quartos em Tag. Sul",
-   "ultimo_visto": "2026-12-08"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartament-1559574642": {
    "area_m2": 55,
@@ -2867,7 +2887,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Alugo apartament",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-01-quarto-1547818922": {
    "area_m2": 49,
@@ -3071,7 +3091,7 @@
    "regiao": "Itapoã",
    "site": "OLX",
    "titulo": "Alugo apartamento 2 quartos no Itapuã Parque - DF",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-2-quartos-no-primeiro-andar-de-fundo-vista-livre-1555942252": {
    "area_m2": 48,
@@ -3191,7 +3211,7 @@
    "regiao": "Itapoã",
    "site": "OLX",
    "titulo": "alugo apartamento dois quartos no itapoâ parque",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-e-li-net-no-jardim-botanico-1553464994": {
    "area_m2": 62,
@@ -3213,6 +3233,26 @@
    "site": "OLX",
    "titulo": "Alugo apartamento e li Net no jardim botânico ",
    "ultimo_visto": "2026-12-04"
+  },
+  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-em-aguas-linda-1559952516": {
+   "area_m2": null,
+   "bairro": "Asa Sul",
+   "chaves": [
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-em-aguas-linda-1559952516"
+   ],
+   "data_publicacao": "2026-12-10",
+   "dist_terminal_km": null,
+   "fuzzy": null,
+   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-em-aguas-linda-1559952516",
+   "notificado": true,
+   "preco": 750,
+   "preco_inicial": 750,
+   "primeiro_visto": "2026-12-10",
+   "quartos": 2,
+   "regiao": "Asa Sul",
+   "site": "OLX",
+   "titulo": "Alugo apartamento em águas linda ",
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-grande-colorado-1548056260": {
    "area_m2": null,
@@ -3435,7 +3475,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "ALUGO APARTAMENTO NA QNC 04 TAGUATINGA NORTE , HÁ 5 RUAS DO CENTRO (Praça do relógio)",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-no-areal-1550392541": {
    "area_m2": 70,
@@ -3503,7 +3543,7 @@
    "regiao": "Itapoã",
    "site": "OLX",
    "titulo": "Alugo apartamento no Itapoã Parque",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-no-itapoa-parque-1558191184": {
    "area_m2": null,
@@ -3524,6 +3564,26 @@
    "site": "OLX",
    "titulo": "ALUGO APARTAMENTO NO ITAPOÃ PARQUE",
    "ultimo_visto": "2026-12-09"
+  },
+  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-no-itapoa-parque-1559934128": {
+   "area_m2": null,
+   "bairro": "Itapoã Parque (Itapoã)",
+   "chaves": [
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-no-itapoa-parque-1559934128"
+   ],
+   "data_publicacao": "2026-12-10",
+   "dist_terminal_km": null,
+   "fuzzy": null,
+   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-no-itapoa-parque-1559934128",
+   "notificado": true,
+   "preco": 1200,
+   "preco_inicial": 1200,
+   "primeiro_visto": "2026-12-10",
+   "quartos": 2,
+   "regiao": "Itapoã",
+   "site": "OLX",
+   "titulo": "Alugo apartamento  no Itapoã Parque ",
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-no-itapoa-parque-3-quartos-1538938048": {
    "area_m2": 60,
@@ -3759,7 +3819,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Alugo apartamento paranoá parque ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-riacho-fundo-i-1551506935": {
    "area_m2": 50,
@@ -3841,7 +3901,7 @@
    "regiao": "Asa Norte",
    "site": "OLX",
    "titulo": "Alugo apt 1 QT QE 40 RUA 18",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apt-de-um-quarto-1552270727": {
    "area_m2": 60,
@@ -3924,7 +3984,7 @@
    "regiao": "Guará",
    "site": "OLX",
    "titulo": "ALUGO APTO 1 QT GUARÁ 2",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-1-quarto-1556805460": {
    "area_m2": null,
@@ -3991,7 +4051,7 @@
    "regiao": "Águas Claras",
    "site": "OLX",
    "titulo": "Alugo Apto 2 quartos na ADE próximo ADM Arniqueiras",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-de-1-quarto-ao-lado-da-eptg-valor-do-aluguel-1-100-00-1544749074": {
    "area_m2": 44,
@@ -4092,7 +4152,7 @@
    "regiao": "Riacho Fundo",
    "site": "OLX",
    "titulo": "ALUGO APTO RIACHO FUNDO 1",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-1-quarto-qng-26-1556574068": {
    "area_m2": null,
@@ -4119,7 +4179,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Alugo Casa 1 Quarto Qng 26",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-da-frente-riacho-fundo-2-1550276023": {
    "area_m2": null,
@@ -4321,7 +4381,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Alugo casa no Vila Nova ?",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-parte-de-cima-1543210070": {
    "area_m2": null,
@@ -4362,7 +4422,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Alugo Casa QNL 20 Conjunto B",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-sobrado-1-100-1541678710": {
    "area_m2": null,
@@ -4756,7 +4816,27 @@
    "regiao": "Park Way",
    "site": "OLX",
    "titulo": "Alugo sala em salão para cabeleireira ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
+  },
+  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-suite-proximo-ao-taguaparque-valor-incluso-agua-luz-e-wi-fi-1559904343": {
+   "area_m2": null,
+   "bairro": "Setor Habitacional Vicente Pires - Trecho 3",
+   "chaves": [
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-suite-proximo-ao-taguaparque-valor-incluso-agua-luz-e-wi-fi-1559904343"
+   ],
+   "data_publicacao": "2026-12-10",
+   "dist_terminal_km": null,
+   "fuzzy": null,
+   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-suite-proximo-ao-taguaparque-valor-incluso-agua-luz-e-wi-fi-1559904343",
+   "notificado": true,
+   "preco": 690,
+   "preco_inicial": 690,
+   "primeiro_visto": "2026-12-10",
+   "quartos": 1,
+   "regiao": "Vicente Pires",
+   "site": "OLX",
+   "titulo": "Alugo suíte próximo ao taguaparque valor incluso água, luz e WI-FI * ",
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-um-apto-de-1-quarto-na-qs-18-riacho-fundo-2-enfrente-o-terminal-de-onibus-1541029912": {
    "area_m2": 50,
@@ -4923,7 +5003,7 @@
    "regiao": "Guará",
    "site": "OLX",
    "titulo": "Aluguel ",
-   "ultimo_visto": "2026-12-08"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-1559725790": {
    "area_m2": null,
@@ -4943,7 +5023,7 @@
    "regiao": "Sobradinho",
    "site": "OLX",
    "titulo": "Aluguel",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-2-quartos-no-riacho-fundo-2-1540995277": {
    "area_m2": 50,
@@ -5065,7 +5145,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Aluguel Apartamento 2 quartos Paranoá Próximo a Rodoviária",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apartamento-2-quartos-sem-fiador-itapoa-parque-1545386739": {
    "area_m2": 45,
@@ -5092,7 +5172,7 @@
    "regiao": "Itapoã",
    "site": "OLX",
    "titulo": "Aluguel apartamento 2 quartos SEM FIADOR ITAPOA PARQUE ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apartamento-guara-i-1-quarto-qi-05-1542772713": {
    "area_m2": 50,
@@ -5253,7 +5333,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "Aluguel Apto Vicente Pires",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-areal-1556890710": {
    "area_m2": null,
@@ -5433,7 +5513,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Aluguel de apartamento de um (01) quarto",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-de-apartamento-na-candangolandia-1538202820": {
    "area_m2": null,
@@ -5553,7 +5633,7 @@
    "regiao": "Riacho Fundo",
    "site": "OLX",
    "titulo": "Aluguel de casa 1 e 2 quartos Riacho fundo 1 ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-de-casa-1-quarto-qnl-1559818650": {
    "area_m2": null,
@@ -5573,7 +5653,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Aluguel de casa, 1 quarto, QNL",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-de-casa-de-fundo-1541329362": {
    "area_m2": null,
@@ -5633,7 +5713,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "Aluguel de espaço para profissional de estética ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-de-otimo-apartamento-na-qc-01-do-rf-2-1522059481": {
    "area_m2": 60,
@@ -5896,7 +5976,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "AP 1Q LINDO TAG. NORTE",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/ap-2-qts-736285884": {
    "area_m2": 45,
@@ -5923,7 +6003,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": " *)ap 2 qts",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/ap-padrao-2-quartos-qe-40-1521203902": {
    "area_m2": 50,
@@ -5963,7 +6043,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "Ap para solteiro ou casal sem filho na VP",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apart-adeac-conjunto-13-1543978103": {
    "area_m2": null,
@@ -6045,7 +6125,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Apartamento - 01 Quarto - QSE 02 - Taguatinga Sul",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-02-quartos-para-locacao-riacho-fundo-ii-brasilia-1535797576": {
    "area_m2": 56,
@@ -6169,7 +6249,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Apartamento 1 Quarto para Alugar no Paranoá - Quadra 12",
-   "ultimo_visto": "2026-12-08"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-para-alugar-no-paranoa-quadra-7-1531013171": {
    "area_m2": null,
@@ -6210,7 +6290,7 @@
    "regiao": "Guará",
    "site": "OLX",
    "titulo": "Apartamento 1 quarto para Locação Guará II, Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-para-locacao-itapoa-i-brasilia-1556314056": {
    "area_m2": 40,
@@ -6373,7 +6453,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "Apartamento ",
-   "ultimo_visto": "2026-12-08"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1quarto-no-s-h-grande-colorado-sodradinho-1549590657": {
    "area_m2": 45,
@@ -6647,7 +6727,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Apartamento 2 quartos para Locação Paranoá, Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-para-locacao-paranoa-brasilia-1546655342": {
    "area_m2": 45,
@@ -6668,7 +6748,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Apartamento 2 quartos para Locação Paranoá, Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-para-locacao-paranoa-brasilia-1546655410": {
    "area_m2": 45,
@@ -6710,7 +6790,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Apartamento 2 quartos para Locação Paranoá, Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-para-locacao-paranoa-brasilia-1558303161": {
    "area_m2": 50,
@@ -6752,7 +6832,7 @@
    "regiao": "Núcleo Bandeirante",
    "site": "OLX",
    "titulo": "Apartamento 2 quartos para Locação SPLM NÚCLEO BANDEIRANTE, Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-para-locacao-taguatinga-norte-brasilia-1537987259": {
    "area_m2": 55,
@@ -6937,7 +7017,7 @@
    "regiao": "Itapoã",
    "site": "OLX",
    "titulo": "Apartamento 3 quartos para Locação Itapoã Parque (Itapoã), Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-alugar-qnl-1525608765": {
    "area_m2": 50,
@@ -6977,7 +7057,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "apartamento aluguel",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-com-1-dormitorio-para-alugar-por-r-800-00-mes-centro-sao-sebastiao-df-1522205218": {
    "area_m2": 70,
@@ -7154,7 +7234,7 @@
    "regiao": "Núcleo Bandeirante",
    "site": "OLX",
    "titulo": "APARTAMENTO DE 01 QT, BEM LOCALIZADO",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-01-quarto-na-qn-14c-1529716919": {
    "area_m2": 60,
@@ -7216,7 +7296,7 @@
    "regiao": "Riacho Fundo",
    "site": "OLX",
    "titulo": "APARTAMENTO DE -01 QUARTO NA QN 8E",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-02-quartos-qnd-56-1545434597": {
    "area_m2": null,
@@ -7256,7 +7336,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Apartamento de 02 quartos - QND 56 Taguatinga Norte",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-1-qt-para-alugar-guara-i-guarapark-r-800-00-1542431405": {
    "area_m2": 50,
@@ -7296,7 +7376,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Apartamento de 1 quarto",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-1-quarto-disponivel-para-locacao-1537355851": {
    "area_m2": null,
@@ -7396,7 +7476,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "Apartamento de 2 quartos em Vicente Pires. ",
-   "ultimo_visto": "2026-12-08"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-2-quartos-localizado-na-placa-das-mercedes-1525333725": {
    "area_m2": 55,
@@ -7458,7 +7538,7 @@
    "regiao": "Sobradinho",
    "site": "OLX",
    "titulo": "Apartamento dois quartos.",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-itapoa-parque-1541874745": {
    "area_m2": null,
@@ -7480,6 +7560,26 @@
    "titulo": "Apartamento Itapoá parque  ",
    "ultimo_visto": "2026-10-08"
   },
+  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-itapoa-parque-1560117306": {
+   "area_m2": null,
+   "bairro": "Itapoã Parque (Itapoã)",
+   "chaves": [
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-itapoa-parque-1560117306"
+   ],
+   "data_publicacao": "2026-12-10",
+   "dist_terminal_km": null,
+   "fuzzy": null,
+   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-itapoa-parque-1560117306",
+   "notificado": true,
+   "preco": 1200,
+   "preco_inicial": 1200,
+   "primeiro_visto": "2026-12-10",
+   "quartos": 2,
+   "regiao": "Itapoã",
+   "site": "OLX",
+   "titulo": "Apartamento Itapoã Parque",
+   "ultimo_visto": "2026-12-10"
+  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-itapoa-parque-condominio-incluso-1501682921": {
    "area_m2": null,
    "bairro": "Itapoã Parque (Itapoã)",
@@ -7498,7 +7598,7 @@
    "regiao": "Itapoã",
    "site": "OLX",
    "titulo": "Apartamento Itapoã parque Condomínio incluso!",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-mobiliado-na-asa-norte-1557048261": {
    "area_m2": 65,
@@ -7539,7 +7639,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "apartamento na qnl amplo quarto grande",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-na-vicente-pires-trecho-3-1536202725": {
    "area_m2": null,
@@ -7620,7 +7720,7 @@
    "regiao": "Riacho Fundo",
    "site": "OLX",
    "titulo": "APARTAMENTO NO TERREO DE 02 QUARTOS QN 14E",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-alugar-1537492803": {
    "area_m2": null,
@@ -7891,6 +7991,27 @@
    "titulo": "APARTAMENTO PARA LOCAÇÃO  CNB 11, TAGUATINGA",
    "ultimo_visto": "2026-11-03"
   },
+  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-locacao-em-brasilia-nucleo-bandeirante-1-dormitorio-1-banheiro-1559898881": {
+   "area_m2": 40,
+   "bairro": "Núcleo Bandeirante",
+   "chaves": [
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-locacao-em-brasilia-nucleo-bandeirante-1-dormitorio-1-banheiro-1559898881",
+    "zap:2926613171"
+   ],
+   "data_publicacao": "2026-12-10",
+   "dist_terminal_km": null,
+   "fuzzy": "fz:850|40|1|Núcleo Bandeirante",
+   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-locacao-em-brasilia-nucleo-bandeirante-1-dormitorio-1-banheiro-1559898881",
+   "notificado": true,
+   "preco": 850,
+   "preco_inicial": 850,
+   "primeiro_visto": "2026-12-10",
+   "quartos": 1,
+   "regiao": "Núcleo Bandeirante",
+   "site": "OLX",
+   "titulo": "Apartamento para Locação em Brasília, Núcleo Bandeirante, 1 dormitório, 1 banheiro",
+   "ultimo_visto": "2026-12-10"
+  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-locacao-na-qe-38-comercio-local-40m2-1553889450": {
    "area_m2": 40,
    "bairro": "Guará II",
@@ -7930,7 +8051,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "APARTAMENTO PARANOÁ PARQUE 2 QUARTOS",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-qe-40-guara-02-1546270782": {
    "area_m2": null,
@@ -8078,7 +8199,7 @@
    "regiao": "Águas Claras",
    "site": "OLX",
    "titulo": "APARTAMENTO RESIDENCIAL PRIMEIRA LOCAÇÃO 1 QUARTO JANELA VIRADO P/ RUA DO LADO DA CATÓLICA",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-riacho-fundo-i-1552654940": {
    "area_m2": 40,
@@ -8202,7 +8323,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "APARTAMENTO - VICENTE PIRES - AVENIDA DA MISERICÓRDIA",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apt-1-quarto-ade-1546948672": {
    "area_m2": null,
@@ -8262,7 +8383,7 @@
    "regiao": "Itapoã",
    "site": "OLX",
    "titulo": "Apto 2 quartos no Itapoã I - ao lado da Smart Fit",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apto-2-quartos-polo-de-modas-guara-1543627383": {
    "area_m2": 60,
@@ -8309,7 +8430,7 @@
    "regiao": "Vicente Pires",
    "site": "OLX",
    "titulo": "Apto de 01 quarto lindo e bem localizado - Prox ao Taguapark e centro de Taguatinga",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apto-de-1qto-com-garagem-em-arniqueiras-agua-claras-1557779989": {
    "area_m2": 50,
@@ -8341,7 +8462,7 @@
    "regiao": "Águas Claras",
    "site": "OLX",
    "titulo": "APTO DE 1QTO COM GARAGEM EM ARNIQUEIRAS ÁGUA CLARAS ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apto-no-guara-2-qe-40-1536026852": {
    "area_m2": 40,
@@ -8676,7 +8797,7 @@
    "regiao": "Itapoã",
    "site": "OLX",
    "titulo": "Casa 2 quartos para Locação Del Lago II (Itapoã), Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-2-quartos-segura-1539444244": {
    "area_m2": 112,
@@ -8849,7 +8970,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Casa de aluguel ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-de-fundo-valo-telefone-watezap-61-9-1558238509": {
    "area_m2": null,
@@ -9175,7 +9296,7 @@
    "regiao": "Riacho Fundo",
    "site": "OLX",
    "titulo": "Casa riacho fundo 2 ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-rk-1551181266": {
    "area_m2": 200,
@@ -9195,7 +9316,7 @@
    "regiao": "Sobradinho",
    "site": "OLX",
    "titulo": "casa RK",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-terrea-novinha-qd-18-1537508410": {
    "area_m2": 70,
@@ -9504,7 +9625,7 @@
    "regiao": "Asa Sul",
    "site": "OLX",
    "titulo": "Homem solteiro procura aluguel ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/imovel-para-aluguel-possui-48-metros-quadrados-com-2-quartos-em-vila-estrutural-brasilia-1550855363": {
    "area_m2": 48,
@@ -9827,6 +9948,26 @@
    "titulo": "oportunidade Alugo Ap 2 qts com armarios Park ibiza 2",
    "ultimo_visto": "2026-09-25"
   },
+  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/otima-localizacao-1560015200": {
+   "area_m2": 48,
+   "bairro": "Taguatinga Centro (Taguatinga)",
+   "chaves": [
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/otima-localizacao-1560015200"
+   ],
+   "data_publicacao": "2026-12-10",
+   "dist_terminal_km": null,
+   "fuzzy": "fz:800|48|1|Taguatinga",
+   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/otima-localizacao-1560015200",
+   "notificado": true,
+   "preco": 800,
+   "preco_inicial": 800,
+   "primeiro_visto": "2026-12-10",
+   "quartos": 1,
+   "regiao": "Taguatinga",
+   "site": "OLX",
+   "titulo": "OTIMA LOCALIZAÇAO ",
+   "ultimo_visto": "2026-12-10"
+  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/otimo-apartamento-de-01-quarto-na-qn-12d-1558223020": {
    "area_m2": 45,
    "bairro": "Riacho Fundo II",
@@ -9845,7 +9986,7 @@
    "regiao": "Riacho Fundo",
    "site": "OLX",
    "titulo": "OTIMO APARTAMENTO DE 01 QUARTO NA QN 12D",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/paulo-1541964214": {
    "area_m2": null,
@@ -9905,7 +10046,7 @@
    "regiao": "Águas Claras",
    "site": "OLX",
    "titulo": "Procura-se colega de quarto em Aguas Claras",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/proxima-upa-e-ultrabox-1557613814": {
    "area_m2": null,
@@ -9925,7 +10066,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Próxima UPA e Ultrabox",
-   "ultimo_visto": "2026-12-08"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/proximo-ao-metro-1531342275": {
    "area_m2": 50,
@@ -10032,7 +10173,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "QND 09 - Alugo casa 1quarto próximo ao Pistão Norte Taguapark Praça do bicalho",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/qnj-30-01-qt-sl-coz-laje-r-890-00-tr-1551203489": {
    "area_m2": 55,
@@ -10173,7 +10314,7 @@
    "regiao": "Taguatinga",
    "site": "OLX",
    "titulo": "Quarto com banheiro em Taguatinga valor livre * ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/r-985-00-aluguel-de-apartamento-sobradinho-nova-colina-1543977999": {
    "area_m2": 80,
@@ -10316,7 +10457,7 @@
    "regiao": "Sobradinho",
    "site": "OLX",
    "titulo": "Setor de expansão econômica ",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/sobradinho-setor-expansao-aluguel-apto-2-qts-sl-coz-bh-1498310393": {
    "area_m2": 55,
@@ -10336,7 +10477,7 @@
    "regiao": "Sobradinho",
    "site": "OLX",
    "titulo": "SObradinho  Setor Expansão Aluguel Apto 2 Qts Sl Coz Bh",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/sobrado-para-aluguel-com-70-metros-quadrados-com-2-quartos-em-setor-oeste-brasilia-df-1547595356": {
    "area_m2": 70,
@@ -10437,7 +10578,7 @@
    "regiao": "Paranoá",
    "site": "OLX",
    "titulo": "Suspenso",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/telefone-1555265504": {
    "area_m2": null,
@@ -10457,7 +10598,7 @@
    "regiao": "Riacho Fundo",
    "site": "OLX",
    "titulo": " * telefone",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/um-otimo-apartamento-falar-comigo-atraves-do-whatsapp-1524279862": {
    "area_m2": 48,
@@ -11055,7 +11196,7 @@
    "regiao": "Águas Claras",
    "site": "DFimóveis",
    "titulo": "QS 05 RUA 600 LOTE 08 APTO 301 Qs 05 - Apartamento com 1 dormitórios para alugar, 40m² por R$ 1.100/mês - Taguatinga Cen",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-areal-aguas-claras-df-qs-6-1418710": {
    "area_m2": 40,
@@ -11219,7 +11360,7 @@
    "regiao": "Guará",
    "site": "DFimóveis",
    "titulo": "Apartamento 1 quartos para Locação Guará II, Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-guara-ii-guara-df-qe-40-conjunto-j-1449731": {
    "area_m2": 50,
@@ -11292,7 +11433,7 @@
    "regiao": "Guará",
    "site": "DFimóveis",
    "titulo": "APARTAMENTO DE 01 QUARTO NO EDIFICIO BRANCO I - GUARÁ II, BRASÍLIA",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-guara-ii-guara-df-rua-15-1456246": {
    "area_m2": 50,
@@ -11485,7 +11626,7 @@
    "regiao": "Riacho Fundo",
    "site": "DFimóveis",
    "titulo": "Apartamento para Locação em Brasília, Riacho Fundo I, 1 dormitório, 1 banheiro",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-setor-habitacional-contagem-sobradinho-df-rodovia-df-0150-km-05-1116882": {
    "area_m2": 40,
@@ -11876,7 +12017,7 @@
    "regiao": "Taguatinga",
    "site": "DFimóveis",
    "titulo": "Aluguel Apartamento 40 m²",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-taguatinga-norte-taguatinga-df-qnh-9-1416092": {
    "area_m2": 50,
@@ -12046,7 +12187,7 @@
    "regiao": "Vicente Pires",
    "site": "DFimóveis",
    "titulo": "Sem Condominio Apartamento com 1 dormitório para alugar, 40 m² por R$ 1.481,32/mês - Vicente Pires - Vicente Pires/",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-vicente-pires-vicente-pires-df-rua-7-191503": {
    "area_m2": 45,
@@ -12520,7 +12661,7 @@
    "regiao": "Itapoã",
    "site": "DFimóveis",
    "titulo": "Apartamento para Locação Itapoã Parque",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-itapoa-parque-paranoa-df-quadra-501-conjunto-2-1272800": {
    "area_m2": 46,
@@ -12548,7 +12689,7 @@
    "regiao": "Itapoã",
    "site": "DFimóveis",
    "titulo": "Apartamento de 2 Quartos para Alugar no Condomínio 48 - Itapoã Parque",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-itapoa-parque-paranoa-df-quadra-501-conjunto-2-1381404": {
    "area_m2": 46,
@@ -12659,7 +12800,7 @@
    "regiao": "Núcleo Bandeirante",
    "site": "DFimóveis",
    "titulo": "Apartamento para Locação em Brasília, Núcleo Bandeirante, 2 dormitórios, 1 banheiro",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-nucleo-rural-lago-oeste-sobradinho-df-via-basevi-ar-03-1406660": {
    "area_m2": 60,
@@ -12712,7 +12853,8 @@
     "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-ii-riacho-fundo-df-qn-30-conjunto-2-1219362",
     "zap:2918671786",
     "url:quintoandar.com.br/imovel/894255732",
-    "url:chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-df-brasilia-riacho-fundo-ii-50m2-rs1100/id-48810126"
+    "url:chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-df-brasilia-riacho-fundo-ii-50m2-rs1100/id-48810126",
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-riacho-fundo-i-proximo-a-passarela-qn-01-conjunto-15-1560074869"
    ],
    "data_publicacao": "2025-08-30",
    "fuzzy": "fz:1100|50|2|Riacho Fundo",
@@ -12726,7 +12868,7 @@
    "regiao": "Riacho Fundo",
    "site": "DFimóveis",
    "titulo": "Aluguel Apartamento 50 m²",
-   "ultimo_visto": "2026-11-17"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-ii-riacho-fundo-df-qn-31-conjunto-4-1439775": {
    "area_m2": 50,
@@ -12774,7 +12916,8 @@
     "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apt-2-quartos-com-garagem-1548280306",
     "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apto-1555047821",
     "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apt-2-quartos-qs-20-1556214196",
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apt-2-quartos-qs-20-rf-2-1556214196"
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apt-2-quartos-qs-20-rf-2-1556214196",
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-2-quartos-no-riacho-fundo-2-1559991596"
    ],
    "data_publicacao": "2026-09-23",
    "fuzzy": "fz:1200|50|2|Riacho Fundo",
@@ -12788,7 +12931,7 @@
    "regiao": "Riacho Fundo",
    "site": "DFimóveis",
    "titulo": "QN 31 CONJUNTO 4 BL 03 LOTE 04 APT 402 - CONDOMÍNIO 18",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-ii-riacho-fundo-df-qs-12-conjunto-2-1438066": {
    "area_m2": 47,
@@ -12906,7 +13049,7 @@
    "regiao": "Taguatinga",
    "site": "DFimóveis",
    "titulo": "Aluguel Apartamento 60 m²",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-setor-placa-da-mercedes-nucleo-bandeirante-df-splm-conjunto-9-743465": {
    "area_m2": 60,
@@ -12928,7 +13071,7 @@
    "regiao": "Núcleo Bandeirante",
    "site": "DFimóveis",
    "titulo": "Apartamento para Locação em Brasília, Setor Placa da Mercedes (Núcleo Bandeirante), 2 dormitórios, 1",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-taguatinga-norte-taguatinga-df-cnb-10-1454970": {
    "area_m2": 59,
@@ -13082,7 +13225,7 @@
    "regiao": "Taguatinga",
    "site": "DFimóveis",
    "titulo": "QNG 30 - Apto 02 Quartos, 55m? por R$1200,00 - Taguatinga Norte/DF",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-taguatinga-norte-taguatinga-df-qnj-26-234957": {
    "area_m2": 40,
@@ -13166,7 +13309,7 @@
    "regiao": "Taguatinga",
    "site": "DFimóveis",
    "titulo": "Apartamento com 2 quartos para Locação em Taguatinga Sul",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-taguatinga-sul-taguatinga-df-cse-5-1317312": {
    "area_m2": 44,
@@ -13324,6 +13467,11 @@
      "de": 1050,
      "em": "2026-12-09",
      "para": 950
+    },
+    {
+     "de": 1050,
+     "em": "2026-12-10",
+     "para": 950
     }
    ],
    "chaves": [
@@ -13348,7 +13496,7 @@
    "regiao": "Taguatinga",
    "site": "DFimóveis",
    "titulo": "Apartamento 2 quartos para Locação Taguatinga Sul",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-taguatinga-sul-taguatinga-df-csg-13-918348": {
    "area_m2": 75,
@@ -13391,7 +13539,7 @@
    "regiao": "Taguatinga",
    "site": "DFimóveis",
    "titulo": "Qse Ae 16 Apartamento com 2 dormitórios para alugar, 46 m² por R$ 1.120,01/mês - Taguatinga Sul - Taguatinga/D",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-vicente-pires-vicente-pires-df-setor-habitacional-vicente-pires-1439615": {
    "area_m2": 50,
@@ -13482,7 +13630,7 @@
    "regiao": "Sobradinho",
    "site": "DFimóveis",
    "titulo": "Casa de 2 quartos no Setor de Mansões",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:dfimoveis.com.br/imovel/casa-2-quartos-aluguel-taguatinga-norte-taguatinga-df-qnl-13-1030379": {
    "area_m2": 70,
@@ -13715,7 +13863,8 @@
    "area_m2": 42,
    "bairro": "Brasília",
    "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-dois-quartos-na-qudra-401-itapoa-parque-3042542362.html"
+    "url:imovelweb.com.br/propriedades/apartamento-dois-quartos-na-qudra-401-itapoa-parque-3042542362.html",
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/terreo-condominio-51-ao-lado-das-paradas-2-quartos-1560082711"
    ],
    "data_publicacao": "2026-09-21",
    "fuzzy": "fz:1100|42|2|Itapoã",
@@ -13729,7 +13878,7 @@
    "regiao": "Itapoã",
    "site": "ImovelWeb",
    "titulo": "Apartamento dois quartos na Qudra 401- Itapoã parque",
-   "ultimo_visto": "2026-09-25"
+   "ultimo_visto": "2026-12-10"
   },
   "url:imovelweb.com.br/propriedades/apartamento-kitchenette-terreo-01-quarto-areal-2980068349.html": {
    "area_m2": 55,
@@ -13777,7 +13926,7 @@
    "regiao": "Paranoá",
    "site": "ImovelWeb",
    "titulo": "Apartamento  para alugar em Itapoa Parque, Paranoá!",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:imovelweb.com.br/propriedades/apartamento-para-alugar-sobradinho-df-2963206664.html": {
    "area_m2": 45,
@@ -13903,7 +14052,7 @@
    "regiao": "Paranoá",
    "site": "ImovelWeb",
    "titulo": "Apartamento para Aluguel - Paranoa, 2 Quartos,  46 m² - Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-riacho-fundo-ii-2-quartos-3044314054.html": {
    "area_m2": 53,
@@ -14160,7 +14309,7 @@
    "regiao": "Paranoá",
    "site": "ImovelWeb",
    "titulo": "Apartamento Paranoá Park 2 qts reformado bem localizado",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:imovelweb.com.br/propriedades/apartamento-paranoa-parque-paranoa-3025413793.html": {
    "area_m2": 60,
@@ -14325,7 +14474,7 @@
    "regiao": "Riacho Fundo",
    "site": "ImovelWeb",
    "titulo": "Casa para Aluguel - Riacho Fundo II, 1 Quarto,  60 m² - Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:imovelweb.com.br/propriedades/casa-para-locacao-em-sobradinho-ii-2953690537.html": {
    "area_m2": 40,
@@ -14354,7 +14503,7 @@
    "regiao": "Sobradinho",
    "site": "ImovelWeb",
    "titulo": "CASA PARA LOCAÇÃO EM SOBRADINHO II",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:imovelweb.com.br/propriedades/casa-taguatinga-norte-taguatinga-3012164930.html": {
    "area_m2": null,
@@ -14711,7 +14860,7 @@
    "regiao": "Guará",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em Guará Ii",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:quintoandar.com.br/imovel/895266408": {
    "area_m2": 47,
@@ -14862,6 +15011,11 @@
      "de": 1100,
      "em": "2026-12-06",
      "para": 1070
+    },
+    {
+     "de": 1070,
+     "em": "2026-12-10",
+     "para": 1040
     }
    ],
    "chaves": [
@@ -14870,17 +15024,17 @@
    ],
    "data_publicacao": "2026-11-04",
    "dist_terminal_km": null,
-   "fuzzy": "fz:1070|60|1|Taguatinga",
+   "fuzzy": "fz:1040|60|1|Taguatinga",
    "link": "https://www.quintoandar.com.br/imovel/895840078",
    "notificado": true,
-   "preco": 1070,
+   "preco": 1040,
    "preco_inicial": 1100,
    "primeiro_visto": "2026-11-05",
    "quartos": 1,
    "regiao": "Taguatinga",
    "site": "QuintoAndar",
    "titulo": "Apartamento de 1 quarto para alugar no Setor M-norte.",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:quintoandar.com.br/imovel/895874742": {
    "area_m2": 54,
@@ -14920,7 +15074,7 @@
    "regiao": "Riacho Fundo",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em Riacho Fundo Ii - 1a Etapa",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "url:wimoveis.com.br/propriedades/apartamento-de-01-quarto-eqnl-21-23-proximo-ao-jk-2995644310.html": {
    "area_m2": 50,
@@ -15001,7 +15155,7 @@
    "regiao": "Taguatinga",
    "site": "ZAP",
    "titulo": "Sem fiador - Alugo QNH - Apartamento 1 Quarto - 500m Hélio Prates - Taguatinga - C25801",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2570166610": {
    "area_m2": 60,
@@ -15022,7 +15176,7 @@
    "regiao": "Vicente Pires",
    "site": "ZAP",
    "titulo": "Apartamento para aluguel possui 60 metros quadrados com 2 quartos",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2570448987": {
    "area_m2": 50,
@@ -15107,7 +15261,7 @@
    "regiao": "Riacho Fundo",
    "site": "ZAP",
    "titulo": "QN 01 CONJUNTO 01 LOTE 06 APARTAMENTO 102 E 201 - RIACHO FUNDO/DF",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2721768182": {
    "area_m2": 55,
@@ -15239,7 +15393,7 @@
    "regiao": "Riacho Fundo",
    "site": "ZAP",
    "titulo": "QN 01 CONJUNTO 01 LOTE 06 APARTAMENTO 201 - RIACHO FUNDO/DF",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2862842561": {
    "area_m2": 49,
@@ -15344,7 +15498,7 @@
    "regiao": "Taguatinga",
    "site": "ZAP",
    "titulo": "Apartamento 2 quartos para Locação Taguatinga Sul (Taguatinga), Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2877289921": {
    "area_m2": 43,
@@ -15385,7 +15539,7 @@
    "regiao": "Asa Sul",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2883109861": {
    "area_m2": 42,
@@ -15809,7 +15963,7 @@
    "regiao": "Paranoá",
    "site": "ZAP",
    "titulo": "Apartamento 2 quartos para Locação Paranoá Parque (Paranoá), Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2912615591": {
    "area_m2": 64,
@@ -15839,7 +15993,7 @@
    "regiao": "Paranoá",
    "site": "ZAP",
    "titulo": "Apartamento 2 quartos para Locação Paranoá, Brasília",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2914370857": {
    "area_m2": 48,
@@ -15930,7 +16084,7 @@
    "regiao": "Vicente Pires",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2916532456": {
    "area_m2": 40,
@@ -15964,7 +16118,9 @@
     "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/predio-novo-taguatinga-sul-r-1-100-00-1-qt-ventilacao-natural-colado-na-universidade-1557272985",
     "zap:2925083311",
     "zap:2925081673",
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/predio-novo-taguatinga-sul-r-1-100-00-1-qt-ventilacao-natural-colado-na-universidade-1559803344"
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/predio-novo-taguatinga-sul-r-1-100-00-1-qt-ventilacao-natural-colado-na-universidade-1559803344",
+    "zap:2926556314",
+    "zap:2926553576"
    ],
    "data_publicacao": "2026-10-08",
    "dist_terminal_km": null,
@@ -15978,7 +16134,7 @@
    "regiao": "Taguatinga",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2916795049": {
    "area_m2": 50,
@@ -16038,7 +16194,7 @@
    "regiao": "Itapoã",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   },
   "zap:2918432241": {
    "area_m2": 42,
@@ -16733,7 +16889,7 @@
    "regiao": "Riacho Fundo",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-09"
+   "ultimo_visto": "2026-12-10"
   }
  },
  "versao": 2
