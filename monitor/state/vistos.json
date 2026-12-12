@@ -26,11 +26,11 @@
   },
   "ss_jb_a": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-11"
+   "ultimo_sucesso": "2026-12-12"
   },
   "ss_jb_b": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-11"
+   "ultimo_sucesso": "2026-12-12"
   },
   "zap_vivareal": {
    "primeiro_sucesso": "2026-09-25",
@@ -4381,7 +4381,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Alugo casa no Vila Nova ?",
-   "ultimo_visto": "2026-12-11"
+   "ultimo_visto": "2026-12-12"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-parte-de-cima-1543210070": {
    "area_m2": null,
@@ -7915,7 +7915,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Apartamento para aluguel, 2 quartos, Centro (São Sebastião) - Brasília/DF",
-   "ultimo_visto": "2026-12-11"
+   "ultimo_visto": "2026-12-12"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-aluguel-de-1-quarto-1-andar-1531853032": {
    "area_m2": 65,
@@ -8950,7 +8950,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Casa de 2 qtos novinha",
-   "ultimo_visto": "2026-12-11"
+   "ultimo_visto": "2026-12-12"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-de-2-quartos-para-aluguel-em-sao-francisco-r-700-00-1541659943": {
    "area_m2": 50,
@@ -9232,7 +9232,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "CASA PARA ALUGUEL NO RESIDENCIAL DO BOSQUE",
-   "ultimo_visto": "2026-12-11"
+   "ultimo_visto": "2026-12-12"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-para-locacao-quadra-301-setor-residencial-oeste-sao-sebastiao-df-valor-do-aluguel-1555552917": {
    "area_m2": 70,
@@ -10316,7 +10316,7 @@
    "regiao": "Jardim Botânico",
    "site": "OLX",
    "titulo": "Quadra 10 rua i casa 5 ",
-   "ultimo_visto": "2026-12-11"
+   "ultimo_visto": "2026-12-12"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/quarto-com-banheiro-em-taguatinga-valor-incluso-agua-luz-e-wi-fi-1551661545": {
    "area_m2": null,
@@ -14904,6 +14904,27 @@
    "titulo": "Apartamento para alugar em Guará Ii",
    "ultimo_visto": "2026-12-10"
   },
+  "url:quintoandar.com.br/imovel/894485777": {
+   "area_m2": 54,
+   "bairro": "Joao Candido",
+   "chaves": [
+    "url:quintoandar.com.br/imovel/894485777",
+    "id:quintoandar:894485777"
+   ],
+   "data_publicacao": "2024-05-07",
+   "dist_terminal_km": 1.76,
+   "fuzzy": "fz:1027|54|1|São Sebastião",
+   "link": "https://www.quintoandar.com.br/imovel/894485777",
+   "notificado": true,
+   "preco": 1027,
+   "preco_inicial": 1027,
+   "primeiro_visto": "2026-12-12",
+   "quartos": 1,
+   "regiao": "São Sebastião",
+   "site": "QuintoAndar",
+   "titulo": "Apartamento para alugar em Joao Candido",
+   "ultimo_visto": "2026-12-12"
+  },
   "url:quintoandar.com.br/imovel/895266408": {
    "area_m2": 47,
    "bairro": "São Sebastião",
@@ -14938,7 +14959,7 @@
    "regiao": "São Sebastião",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em São Sebastião",
-   "ultimo_visto": "2026-12-11"
+   "ultimo_visto": "2026-12-12"
   },
   "url:quintoandar.com.br/imovel/895683804": {
    "area_m2": 46,
@@ -16099,7 +16120,7 @@
    "regiao": "São Sebastião",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-11"
+   "ultimo_visto": "2026-12-12"
   },
   "zap:2916191879": {
    "area_m2": 40,
@@ -16910,7 +16931,7 @@
    "regiao": "São Sebastião",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-11"
+   "ultimo_visto": "2026-12-12"
   },
   "zap:2926227147": {
    "area_m2": 55,
