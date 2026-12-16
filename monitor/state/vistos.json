@@ -4404,6 +4404,26 @@
    "titulo": "Alugo casa de 2 quartos ",
    "ultimo_visto": "2026-12-03"
   },
+  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-de-fundo-1561518942": {
+   "area_m2": null,
+   "bairro": "Areal (Águas Claras)",
+   "chaves": [
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-de-fundo-1561518942"
+   ],
+   "data_publicacao": "2026-12-16",
+   "dist_terminal_km": null,
+   "fuzzy": null,
+   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-de-fundo-1561518942",
+   "notificado": true,
+   "preco": 850,
+   "preco_inicial": 850,
+   "primeiro_visto": "2026-12-16",
+   "quartos": 2,
+   "regiao": "Águas Claras",
+   "site": "OLX",
+   "titulo": "Alugo casa de fundo ",
+   "ultimo_visto": "2026-12-16"
+  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-de-fundo-com-3-quartos-1534480473": {
    "area_m2": null,
    "bairro": "Vila São José (Vicente Pires)",
@@ -5267,6 +5287,26 @@
    "regiao": "Sobradinho",
    "site": "OLX",
    "titulo": "ALUGUEL AP 1Q ",
+   "ultimo_visto": "2026-12-16"
+  },
+  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apartamento-01-quarto-1561546205": {
+   "area_m2": null,
+   "bairro": "Paranoá",
+   "chaves": [
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apartamento-01-quarto-1561546205"
+   ],
+   "data_publicacao": "2026-12-16",
+   "dist_terminal_km": null,
+   "fuzzy": null,
+   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apartamento-01-quarto-1561546205",
+   "notificado": true,
+   "preco": 950,
+   "preco_inicial": 950,
+   "primeiro_visto": "2026-12-16",
+   "quartos": 1,
+   "regiao": "Paranoá",
+   "site": "OLX",
+   "titulo": "Aluguel: Apartamento 01 Quarto",
    "ultimo_visto": "2026-12-16"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apartamento-01-quarto-no-riacho-fundo-2-1537642266": {
@@ -6214,7 +6254,9 @@
    ],
    "chaves": [
     "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/ap-2-qts-736285884",
-    "zap:2899269781"
+    "zap:2899269781",
+    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-45m-1561451450",
+    "zap:2899267794"
    ],
    "data_publicacao": "2026-09-09",
    "dist_terminal_km": null,
@@ -13896,6 +13938,11 @@
      "de": 1050,
      "em": "2026-12-15",
      "para": 950
+    },
+    {
+     "de": 1050,
+     "em": "2026-12-16",
+     "para": 950
     }
    ],
    "chaves": [
@@ -13909,11 +13956,11 @@
     "zap:2899726173"
    ],
    "data_publicacao": "2026-09-24",
-   "fuzzy": "fz:1050|50|2|Taguatinga",
+   "fuzzy": "fz:950|50|2|Taguatinga",
    "link": "https://www.dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-taguatinga-sul-taguatinga-df-cse-5-1400237",
    "motivo": "seed",
    "notificado": false,
-   "preco": 1050,
+   "preco": 950,
    "preco_inicial": 1050,
    "primeiro_visto": "2026-09-25",
    "quartos": 2,
