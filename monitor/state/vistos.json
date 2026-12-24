@@ -38,67 +38,6 @@
   }
  },
  "itens": {
-  "url:casamineira.com.br/imovel/aluguel/apartamento-1-quarto-para-alugar-no-setor-de-industrias-bernardo-sayao-nucleo-bandeirante-brasilia-df/2988512165": {
-   "area_m2": 53,
-   "bairro": "Setor de Indústrias Bernardo Sayão (Núcleo Bandeirante)",
-   "chaves": [
-    "url:casamineira.com.br/imovel/aluguel/apartamento-1-quarto-para-alugar-no-setor-de-industrias-bernardo-sayao-nucleo-bandeirante-brasilia-df/2988512165"
-   ],
-   "data_publicacao": null,
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1155|53|1|Núcleo Bandeirante",
-   "link": "https://www.casamineira.com.br/imovel/aluguel/apartamento-1-quarto-para-alugar-no-setor-de-industrias-bernardo-sayao-nucleo-bandeirante-brasilia-df/2988512165",
-   "notificado": true,
-   "preco": 1155,
-   "preco_inicial": 1155,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Núcleo Bandeirante",
-   "site": "Casa Mineira",
-   "titulo": "Apartamento para aluguel no Setor de Indústrias Bernardo Sayão. 1 quarto, animais permitidos.",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:casamineira.com.br/imovel/aluguel/apartamento-1-quarto-para-alugar-no-setor-residencial-oeste-sao-sebastiao-brasilia-df/2971789626": {
-   "area_m2": 40,
-   "bairro": "Setor Residencial Oeste (São Sebastião)",
-   "chaves": [
-    "url:casamineira.com.br/imovel/aluguel/apartamento-1-quarto-para-alugar-no-setor-residencial-oeste-sao-sebastiao-brasilia-df/2971789626",
-    "id:casa mineira:2971789626"
-   ],
-   "data_publicacao": null,
-   "fuzzy": "fz:860|40|1|São Sebastião",
-   "link": "https://www.casamineira.com.br/imovel/aluguel/apartamento-1-quarto-para-alugar-no-setor-residencial-oeste-sao-sebastiao-brasilia-df/2971789626",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 860,
-   "preco_inicial": 860,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "São Sebastião",
-   "site": "Casa Mineira",
-   "titulo": "Sobre o imóvel: Possui cooktop. Valores: - Aluguel: R$ 860. - Condomínio: R$ 200. - iptu: R$ 0. Seu imóvel sem burocraci",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:casamineira.com.br/imovel/aluguel/apartamento-1-quarto-para-alugar-no-taguatinga-norte-taguatinga-brasilia-df/3045074196": {
-   "area_m2": 52,
-   "bairro": "Taguatinga Norte (Taguatinga)",
-   "chaves": [
-    "url:casamineira.com.br/imovel/aluguel/apartamento-1-quarto-para-alugar-no-taguatinga-norte-taguatinga-brasilia-df/3045074196"
-   ],
-   "data_publicacao": null,
-   "fuzzy": "fz:1100|52|1|Taguatinga",
-   "link": "https://www.casamineira.com.br/imovel/aluguel/apartamento-1-quarto-para-alugar-no-taguatinga-norte-taguatinga-brasilia-df/3045074196",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "Casa Mineira",
-   "titulo": "Uma excelente oportunidade para quem busca localização, praticidade e flexibilidade em um único imóvel! Características ",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-df-brasilia-sao-sebastiao-54m2-rs1027/id-37422407": {
    "area_m2": null,
    "bairro": "São Sebastião",
@@ -707,26 +646,6 @@
    "titulo": "Apartamento, 1 Quarto",
    "ultimo_visto": "2026-10-08"
   },
-  "url:correiobraziliense.lugarcerto.com.br/imovel/apartamento-1-quarto-taguatinga-norte-taguatinga-aluguel-rs1200-id-353725997": {
-   "area_m2": null,
-   "bairro": "Taguatinga Norte",
-   "chaves": [
-    "url:correiobraziliense.lugarcerto.com.br/imovel/apartamento-1-quarto-taguatinga-norte-taguatinga-aluguel-rs1200-id-353725997"
-   ],
-   "data_publicacao": "2026-09-10",
-   "fuzzy": null,
-   "link": "https://correiobraziliense.lugarcerto.com.br/imovel/apartamento-1-quarto-taguatinga-norte-taguatinga-aluguel-rs1200-id-353725997",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "Lugar Certo",
-   "titulo": "Apartamento, 1 Quarto",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:correiobraziliense.lugarcerto.com.br/imovel/apartamento-2-quartos-area-de-desenvolvimento-economico-aguas-claras-72m2-aluguel-rs1100-id-352264038": {
    "area_m2": 72,
    "bairro": "Área de Desenvolvimento Econômico",
@@ -892,26 +811,6 @@
    "site": "Lugar Certo",
    "titulo": "Apartamento para Locação em Brasília, Núcleo Bandeirante, 3 dormitórios, 1 banheiro",
    "ultimo_visto": "2026-11-23"
-  },
-  "url:correiobraziliense.lugarcerto.com.br/imovel/apartamento-asa-norte-brasilia-plano-piloto-aluguel-rs1200-id-353732700": {
-   "area_m2": null,
-   "bairro": "Asa Norte",
-   "chaves": [
-    "url:correiobraziliense.lugarcerto.com.br/imovel/apartamento-asa-norte-brasilia-plano-piloto-aluguel-rs1200-id-353732700"
-   ],
-   "data_publicacao": "2026-08-10",
-   "fuzzy": null,
-   "link": "https://correiobraziliense.lugarcerto.com.br/imovel/apartamento-asa-norte-brasilia-plano-piloto-aluguel-rs1200-id-353732700",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": null,
-   "regiao": "Asa Norte",
-   "site": "Lugar Certo",
-   "titulo": "Apartamento",
-   "ultimo_visto": "2026-09-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/acessorios-para-cameras-e-filmadoras/adaptador-de-lente-canon-la-dc58b-1556804656": {
    "area_m2": null,
@@ -2730,27 +2629,6 @@
    "titulo": "Aluga-se Casa com 2 Quartos",
    "ultimo_visto": "2026-10-29"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-com-2-quartos-na-ar-05-sobradinho-ii-1531183016": {
-   "area_m2": 65,
-   "bairro": "Setor Oeste (Sobradinho II)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-com-2-quartos-na-ar-05-sobradinho-ii-1531183016",
-    "zap:2909048624"
-   ],
-   "data_publicacao": "2026-08-31",
-   "fuzzy": "fz:1000|65|2|Sobradinho",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-com-2-quartos-na-ar-05-sobradinho-ii-1531183016",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Sobradinho",
-   "site": "OLX",
-   "titulo": "Aluga-se Casa com 2 quartos na AR 05 Sobradinho II",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-de-01-quarto-na-qs-11-areal-1532539060": {
    "area_m2": null,
    "bairro": "Areal (Águas Claras)",
@@ -2897,26 +2775,6 @@
    "site": "OLX",
    "titulo": "Aluga-se casa na Quadra 14 do Paranoá ",
    "ultimo_visto": "2026-11-27"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-no-itapoa-1521213723": {
-   "area_m2": 75,
-   "bairro": "Del Lago II (Itapoã)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-no-itapoa-1521213723"
-   ],
-   "data_publicacao": "2026-07-26",
-   "fuzzy": "fz:1200|75|2|Itapoã",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-no-itapoa-1521213723",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Itapoã",
-   "site": "OLX",
-   "titulo": "Aluga-se casa no itapoã",
-   "ultimo_visto": "2026-09-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-m-norte-parte-debaixo-1542511995": {
    "area_m2": null,
@@ -5069,26 +4927,6 @@
    "titulo": "Alugo lindo apartamento Paranoa Parque",
    "ultimo_visto": "2026-11-12"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-lindo-apto-no-rf-2-com-wi-fi-1536845880": {
-   "area_m2": 40,
-   "bairro": "Riacho Fundo II",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-lindo-apto-no-rf-2-com-wi-fi-1536845880"
-   ],
-   "data_publicacao": "2026-09-19",
-   "fuzzy": "fz:690|40|1|Riacho Fundo",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-lindo-apto-no-rf-2-com-wi-fi-1536845880",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 690,
-   "preco_inicial": 690,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Riacho Fundo",
-   "site": "OLX",
-   "titulo": "Alugo lindo apto no RF 2 com wi-fi",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-lote-com-barraco-650-do-lado-do-galenos-1538621074": {
    "area_m2": 80,
    "bairro": "Riacho Fundo II",
@@ -5384,26 +5222,6 @@
    "site": "OLX",
    "titulo": "Alugo uma casa no itapoa  01 ",
    "ultimo_visto": "2026-11-19"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-1532333691": {
-   "area_m2": null,
-   "bairro": "Cruzeiro do Sul",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-1532333691"
-   ],
-   "data_publicacao": "2026-09-04",
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-1532333691",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 850,
-   "preco_inicial": 850,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Cruzeiro",
-   "site": "OLX",
-   "titulo": "Aluguel ",
-   "ultimo_visto": "2026-09-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-1539985061": {
    "area_m2": null,
@@ -5775,26 +5593,6 @@
    "titulo": "Aluguel Apartamento Residencial Parque Riacho 2 Riacho Fundo",
    "ultimo_visto": "2026-10-21"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apt-no-paranoa-qd-20-1537529133": {
-   "area_m2": 50,
-   "bairro": "Paranoá",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apt-no-paranoa-qd-20-1537529133"
-   ],
-   "data_publicacao": "2026-09-21",
-   "fuzzy": "fz:980|50|1|Paranoá",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apt-no-paranoa-qd-20-1537529133",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 980,
-   "preco_inicial": 980,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Paranoá",
-   "site": "OLX",
-   "titulo": "Aluguel Apt no Paranoá QD 20",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-apt-sudoeste-1550167717": {
    "area_m2": null,
    "bairro": "Setor Sudoeste",
@@ -5994,26 +5792,6 @@
    "site": "OLX",
    "titulo": "Aluguel casa Vila rabelo 01 ",
    "ultimo_visto": "2026-11-05"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-ceu-azul-1538123847": {
-   "area_m2": 48,
-   "bairro": "Cruzeiro do Sul",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-ceu-azul-1538123847"
-   ],
-   "data_publicacao": "2026-09-23",
-   "fuzzy": "fz:900|48|2|Cruzeiro",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-ceu-azul-1538123847",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 900,
-   "preco_inicial": 900,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Cruzeiro",
-   "site": "OLX",
-   "titulo": "Aluguel Céu Azul",
-   "ultimo_visto": "2026-09-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-de-apart-riacho-fundo-2-1544395923": {
    "area_m2": null,
@@ -6668,26 +6446,6 @@
    "titulo": " *)ap 2 qts",
    "ultimo_visto": "2026-12-23"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/ap-padrao-2-quartos-qe-40-1521203902": {
-   "area_m2": 50,
-   "bairro": "Setor Habitacional Vicente Pires",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/ap-padrao-2-quartos-qe-40-1521203902"
-   ],
-   "data_publicacao": "2026-07-26",
-   "fuzzy": "fz:1000|50|2|Vicente Pires",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/ap-padrao-2-quartos-qe-40-1521203902",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Vicente Pires",
-   "site": "OLX",
-   "titulo": "AP padrão 2 quartos QE 40",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/ap-para-solteiro-ou-casal-sem-filho-na-vp-1546608081": {
    "area_m2": 45,
    "bairro": "Setor Habitacional Vicente Pires - Trecho 3",
@@ -7044,26 +6802,6 @@
    "titulo": "Apartamento 1 quarto para Locação Paranoá, Brasília",
    "ultimo_visto": "2026-11-04"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-para-locacao-setor-placa-da-mercedes-nucleo-bandeirante-brasilia-1538016059": {
-   "area_m2": 40,
-   "bairro": "Setor Placa da Mercedes (Núcleo Bandeirante)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-para-locacao-setor-placa-da-mercedes-nucleo-bandeirante-brasilia-1538016059"
-   ],
-   "data_publicacao": "2026-09-23",
-   "fuzzy": "fz:800|40|1|Núcleo Bandeirante",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-para-locacao-setor-placa-da-mercedes-nucleo-bandeirante-brasilia-1538016059",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 800,
-   "preco_inicial": 800,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Núcleo Bandeirante",
-   "site": "OLX",
-   "titulo": "Apartamento 1 quarto para Locação Setor Placa da Mercedes (Núcleo Bandeirante), Brasília",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-suite-e-1-quarto-pequeno-com-garagem-taguatinga-norte-qng-18-1561792648": {
    "area_m2": 50,
    "bairro": "Taguatinga Norte (Taguatinga)",
@@ -7275,26 +7013,6 @@
    "titulo": "Apartamento 2 quartos, cozinha e área de serviço com armário planejado",
    "ultimo_visto": "2026-12-06"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-itapoa-parque-1525854790": {
-   "area_m2": 46,
-   "bairro": "Itapoã Parque (Itapoã)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-itapoa-parque-1525854790"
-   ],
-   "data_publicacao": "2026-08-12",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1050|46|2|Itapoã",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-itapoa-parque-1525854790",
-   "notificado": true,
-   "preco": 1050,
-   "preco_inicial": 1050,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Itapoã",
-   "site": "OLX",
-   "titulo": "Apartamento 2 quartos Itapoã Parque ",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-mobiliado-no-itapoa-parque-pronto-para-morar-1531482063": {
    "area_m2": null,
    "bairro": "Itapoã I",
@@ -7314,27 +7032,6 @@
    "site": "OLX",
    "titulo": "Apartamento 2 Quartos Mobiliado no Itapoã Parque - Pronto para Morar ",
    "ultimo_visto": "2026-10-31"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-no-condominio-parque-riacho-32-com-garagem-coberta-para-aluguel-ria-1497133691": {
-   "area_m2": 45,
-   "bairro": "Riacho Fundo II",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-no-condominio-parque-riacho-32-com-garagem-coberta-para-aluguel-ria-1497133691",
-    "zap:2882892878"
-   ],
-   "data_publicacao": "2026-04-26",
-   "fuzzy": "fz:1199|45|2|Riacho Fundo",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-no-condominio-parque-riacho-32-com-garagem-coberta-para-aluguel-ria-1497133691",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1199,
-   "preco_inicial": 1199,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "OLX",
-   "titulo": "Apartamento 2 Quartos no Condomínio Parque Riacho 32 com Garagem Coberta para Aluguel  Ria",
-   "ultimo_visto": "2026-09-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-no-itapoa-parque-1556628578": {
    "area_m2": null,
@@ -8453,26 +8150,6 @@
    "site": "OLX",
    "titulo": "APARTAMENTO NO TERREO DE 02 QUARTOS QN 14E",
    "ultimo_visto": "2026-12-23"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-alugar-1537492803": {
-   "area_m2": null,
-   "bairro": "Taguatinga Sul (Taguatinga)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-alugar-1537492803"
-   ],
-   "data_publicacao": "2026-09-21",
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-alugar-1537492803",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 950,
-   "preco_inicial": 950,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "OLX",
-   "titulo": "Apartamento para alugar",
-   "ultimo_visto": "2026-09-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-alugar-64-m-por-r-1-948-82-mes-taguatinga-sul-taguatinga-df-1525885541": {
    "area_m2": 64,
@@ -9904,26 +9581,6 @@
    "titulo": "Casa de fundos na MI-13 do Lago Norte ",
    "ultimo_visto": "2026-12-23"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-de-fundos-setor-m-norte-taguatinga-1537880548": {
-   "area_m2": null,
-   "bairro": "Taguatinga Norte (Taguatinga)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-de-fundos-setor-m-norte-taguatinga-1537880548"
-   ],
-   "data_publicacao": "2026-09-22",
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-de-fundos-setor-m-norte-taguatinga-1537880548",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 800,
-   "preco_inicial": 800,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "OLX",
-   "titulo": "Casa de Fundos Setor M norte Taguatinga ",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-na-estrutural-com-dois-quartos-banheiro-area-de-servico-sala-e-cozinha-muito-grande-1552521264": {
    "area_m2": 110,
    "bairro": "Setor Leste (Vila Estrutural)",
@@ -10169,27 +9826,6 @@
    "site": "OLX",
    "titulo": "Casa um quarto ao lado do taguaparque",
    "ultimo_visto": "2026-10-04"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/cng-01-taguacenter-reformado-aluguel-apartamento-1-quarto-taguatinga-norte-c25801-1421850030": {
-   "area_m2": 43,
-   "bairro": "Taguatinga Norte (Taguatinga)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/cng-01-taguacenter-reformado-aluguel-apartamento-1-quarto-taguatinga-norte-c25801-1421850030",
-    "zap:2821881032"
-   ],
-   "data_publicacao": "2025-07-21",
-   "fuzzy": "fz:1150|43|1|Taguatinga",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/cng-01-taguacenter-reformado-aluguel-apartamento-1-quarto-taguatinga-norte-c25801-1421850030",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1150,
-   "preco_inicial": 1150,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "OLX",
-   "titulo": "CNG 01 Taguacenter - REFORMADO - Aluguel apartamento 1 Quarto - Taguatinga Norte - C25801",
-   "ultimo_visto": "2026-09-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/escolha-o-seu-solteiro-a-perfeito-aluguel-paranoa-com-proprietario-1552484498": {
    "area_m2": null,
@@ -10800,26 +10436,6 @@
    "site": "OLX",
    "titulo": "Oportiunidade - CSE 05 Apto 2qts s/ condominio",
    "ultimo_visto": "2026-09-30"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/oportunidade-alugo-ap-2-qts-com-armarios-park-ibiza-2-1526986641": {
-   "area_m2": 47,
-   "bairro": "Parque São Sebastião",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/oportunidade-alugo-ap-2-qts-com-armarios-park-ibiza-2-1526986641"
-   ],
-   "data_publicacao": "2026-08-17",
-   "fuzzy": "fz:650|47|2|São Sebastião",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/oportunidade-alugo-ap-2-qts-com-armarios-park-ibiza-2-1526986641",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 650,
-   "preco_inicial": 650,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "São Sebastião",
-   "site": "OLX",
-   "titulo": "oportunidade Alugo Ap 2 qts com armarios Park ibiza 2",
-   "ultimo_visto": "2026-09-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/oportunidade-de-locacao-apto-itapoa-del-lago-2-1560942771": {
    "area_m2": 60,
@@ -13962,26 +13578,6 @@
    "titulo": "QS 27 | Riacho Fundo II | 2 Quartos + Escritório | Nascente | Vista Livre | 1 Vaga",
    "ultimo_visto": "2026-10-01"
   },
-  "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-riacho-fundo-df-cls-4-bloco-b-1410229": {
-   "area_m2": 40,
-   "bairro": "RIACHO FUNDO",
-   "chaves": [
-    "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-riacho-fundo-df-cls-4-bloco-b-1410229"
-   ],
-   "data_publicacao": "2026-08-11",
-   "fuzzy": "fz:1200|40|2|Riacho Fundo",
-   "link": "https://www.dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-riacho-fundo-df-cls-4-bloco-b-1410229",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "DFimóveis",
-   "titulo": "Edifício Genesis",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-riacho-fundo-df-qn-5-conjunto-9-1423507": {
    "area_m2": 46,
    "bairro": "RIACHO FUNDO",
@@ -14682,86 +14278,6 @@
    "titulo": "Excelente Localização! OPORTUNIDADE! EXCELENTE CUSTO X BENEFÍCIO!!!",
    "ultimo_visto": "2026-10-07"
   },
-  "url:imovelweb.com.br/propriedades/aluga-se-imovel-no-paranoa-3010412611.html": {
-   "area_m2": 80,
-   "bairro": "Paranoá Parque",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/aluga-se-imovel-no-paranoa-3010412611.html"
-   ],
-   "data_publicacao": "2026-06-29",
-   "fuzzy": "fz:950|80|1|Paranoá",
-   "link": "https://www.imovelweb.com.br/propriedades/aluga-se-imovel-no-paranoa-3010412611.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 950,
-   "preco_inicial": 950,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Paranoá",
-   "site": "ImovelWeb",
-   "titulo": "ALUGA-SE IMÓVEL NO PARANOÁ",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-02-quartos-no-condominio-paranoa-2975824661.html": {
-   "area_m2": 55,
-   "bairro": "Paranoá",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-02-quartos-no-condominio-paranoa-2975824661.html"
-   ],
-   "data_publicacao": "2026-08-23",
-   "fuzzy": "fz:1100|55|2|Paranoá",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-02-quartos-no-condominio-paranoa-2975824661.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Paranoá",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO 02 QUARTOS NO CONDOMÍNIO PARANOÁ PARQUE/BRASILIA-DF",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-1-quarto-grande-e-com-varanda-riacho-fundo-3046092294.html": {
-   "area_m2": 42,
-   "bairro": "Riacho Fundo I",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-1-quarto-grande-e-com-varanda-riacho-fundo-3046092294.html"
-   ],
-   "data_publicacao": "2026-09-13",
-   "fuzzy": "fz:1200|42|1|Riacho Fundo",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-1-quarto-grande-e-com-varanda-riacho-fundo-3046092294.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Riacho Fundo",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento 1 quarto grande e com varanda Riacho fundo 1",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-2-andar-com-01-quarto-eqnl-21-23.-2976212265.html": {
-   "area_m2": 80,
-   "bairro": "Taguatinga Norte",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-2-andar-com-01-quarto-eqnl-21-23.-2976212265.html"
-   ],
-   "data_publicacao": "2026-09-13",
-   "fuzzy": "fz:950|80|1|Taguatinga",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-2-andar-com-01-quarto-eqnl-21-23.-2976212265.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 950,
-   "preco_inicial": 950,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO 2º ANDAR, COM 01 QUARTO, EQNL 21/23.",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:imovelweb.com.br/propriedades/apartamento-2-quartos-itapoa-parque-3042737706.html": {
    "area_m2": 46,
    "bairro": "Itapoã",
@@ -14782,26 +14298,6 @@
    "site": "ImovelWeb",
    "titulo": "Apartamento 2 Quartos Itapoã Parque",
    "ultimo_visto": "2026-10-04"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-com-1-dormitorio-para-alugar-55-m-3043993168.html": {
-   "area_m2": 55,
-   "bairro": "Grande Colorado",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-com-1-dormitorio-para-alugar-55-m-3043993168.html"
-   ],
-   "data_publicacao": "2026-09-12",
-   "fuzzy": "fz:700|55|1|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-com-1-dormitorio-para-alugar-55-m-3043993168.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 700,
-   "preco_inicial": 700,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento com 1 dormitório para alugar, 55 m² - Grande Colorado - Sobradinho/DF",
-   "ultimo_visto": "2026-09-25"
   },
   "url:imovelweb.com.br/propriedades/apartamento-com-1-dormitorio-para-alugar-55-m-por-r$-3042411949.html": {
    "area_m2": 45,
@@ -14849,26 +14345,6 @@
    "titulo": "Apartamento com 2 dormitórios para alugar por R$ 1.200/mês - Vila São José - São Sebastião/DF",
    "ultimo_visto": "2026-10-05"
   },
-  "url:imovelweb.com.br/propriedades/apartamento-de-1-quarto-qnm-40-conjunto-a2-3045648297.html": {
-   "area_m2": 50,
-   "bairro": "Taguatinga",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-de-1-quarto-qnm-40-conjunto-a2-3045648297.html"
-   ],
-   "data_publicacao": "2026-09-08",
-   "fuzzy": "fz:600|50|1|Taguatinga",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-de-1-quarto-qnm-40-conjunto-a2-3045648297.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 600,
-   "preco_inicial": 600,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento de 1 quarto - QNM 40 CONJUNTO A2 - TAGUATINGA NORTE",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:imovelweb.com.br/propriedades/apartamento-dois-quartos-na-qudra-401-itapoa-parque-3042542362.html": {
    "area_m2": 42,
    "bairro": "Brasília",
@@ -14889,26 +14365,6 @@
    "site": "ImovelWeb",
    "titulo": "Apartamento dois quartos na Qudra 401- Itapoã parque",
    "ultimo_visto": "2026-12-16"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-kitchenette-terreo-01-quarto-areal-2980068349.html": {
-   "area_m2": 55,
-   "bairro": "Areal",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-kitchenette-terreo-01-quarto-areal-2980068349.html"
-   ],
-   "data_publicacao": "2026-08-24",
-   "fuzzy": "fz:1150|55|1|Águas Claras",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-kitchenette-terreo-01-quarto-areal-2980068349.html",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1150,
-   "preco_inicial": 1150,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Águas Claras",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento - Kitchenette - Térreo - 01 quarto - Areal - águas Claras - Aluguel - Locação",
-   "ultimo_visto": "2026-09-25"
   },
   "url:imovelweb.com.br/propriedades/apartamento-para-alugar-em-itapoa-parque-paranoa!-3034647481.html": {
    "area_m2": 46,
@@ -14937,68 +14393,6 @@
    "site": "ImovelWeb",
    "titulo": "Apartamento  para alugar em Itapoa Parque, Paranoá!",
    "ultimo_visto": "2026-12-23"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-alugar-sobradinho-df-2963206664.html": {
-   "area_m2": 45,
-   "bairro": "Sobradinho",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-alugar-sobradinho-df-2963206664.html"
-   ],
-   "data_publicacao": "2026-05-17",
-   "fuzzy": "fz:1000|45|2|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-alugar-sobradinho-df-2963206664.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO PARA ALUGAR SOBRADINHO DF",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-aguas-claras-2-quartos-3046818088.html": {
-   "area_m2": 42,
-   "bairro": "Aguas Norte",
-   "chaves": [
-    "url:casamineira.com.br/imovel/aluguel/apartamento-2-quartos-para-alugar-no-aguas-sul-aguas-claras-df/3046800910",
-    "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-aguas-claras-2-quartos-3046818088.html",
-    "url:quintoandar.com.br/imovel/895476651"
-   ],
-   "data_publicacao": "2026-09-24",
-   "fuzzy": "fz:1200|42|2|Águas Claras",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-aluguel-aguas-claras-2-quartos-3046818088.html",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Águas Claras",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento para Aluguel - Águas Claras, 2 Quartos,  42 m² - Brasília",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-asa-norte-2-quartos-46-3044313747.html": {
-   "area_m2": 46,
-   "bairro": "Brasília",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-asa-norte-2-quartos-46-3044313747.html"
-   ],
-   "data_publicacao": "2026-09-24",
-   "fuzzy": "fz:1199|46|2|Asa Norte",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-aluguel-asa-norte-2-quartos-46-3044313747.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1199,
-   "preco_inicial": 1199,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Asa Norte",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento para Aluguel - Asa Norte, 2 Quartos,  46 m² - Brasília",
-   "ultimo_visto": "2026-09-25"
   },
   "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-paranoa-2-quartos-46-m-3041516602.html": {
    "area_m2": 46,
@@ -15108,191 +14502,6 @@
    "titulo": "Apartamento para Aluguel - Riacho Fundo II, 2 Quartos,  53 m² - Brasília",
    "ultimo_visto": "2026-10-08"
   },
-  "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-riacho-fundo-ii-2-quartos-3046324487.html": {
-   "area_m2": 54,
-   "bairro": "Riacho Fundo II",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-riacho-fundo-ii-2-quartos-3046324487.html",
-    "url:casamineira.com.br/imovel/aluguel/apartamento-2-quartos-para-alugar-no-riacho-fundo-ii-brasilia-df/3001461304"
-   ],
-   "data_publicacao": "2026-09-24",
-   "fuzzy": "fz:1180|54|2|Riacho Fundo",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-aluguel-riacho-fundo-ii-2-quartos-3046324487.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1180,
-   "preco_inicial": 1180,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento para Aluguel - Riacho Fundo II, 2 Quartos,  54 m² - Brasília",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-sobradinho-i-2-quartos-3044165813.html": {
-   "area_m2": 46,
-   "bairro": "Sobradinho",
-   "chaves": [
-    "url:casamineira.com.br/imovel/aluguel/apartamento-2-quartos-para-alugar-no-sobradinho-sobradinho-df/3044302159",
-    "url:chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-df-brasilia-sobradinho-46m2-rs1150/id-46275771",
-    "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-sobradinho-i-2-quartos-3044165813.html",
-    "url:imovelweb.com.br/propriedades/apartamento-para-aluguel-sobradinho-i-2-quartos-3044312541.html",
-    "url:wimoveis.com.br/propriedades/apartamento-para-aluguel-sobradinho-i-2-quartos-3044165813.html"
-   ],
-   "data_publicacao": "2026-09-24",
-   "fuzzy": "fz:1150|46|2|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-aluguel-sobradinho-i-2-quartos-3044165813.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1150,
-   "preco_inicial": 1150,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento para Aluguel - Sobradinho I, 2 Quartos,  46 m² - Brasília",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-locacao-na-quadra-02-edificio-alvina-3046681448.html": {
-   "area_m2": 50,
-   "bairro": "Sobradinho",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-locacao-na-quadra-02-edificio-alvina-3046681448.html"
-   ],
-   "data_publicacao": "2026-09-21",
-   "fuzzy": "fz:1200|50|1|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-locacao-na-quadra-02-edificio-alvina-3046681448.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO PARA LOCAÇÃO NA QUADRA 02 EDIFÍCIO ALVINA BANDEIRA SOBRADINHO-DF",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-locacao-no-itap-a-parque-condominio-3015831563.html": {
-   "area_m2": null,
-   "bairro": "Brasília",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-locacao-no-itap-a-parque-condominio-3015831563.html"
-   ],
-   "data_publicacao": "2026-04-18",
-   "fuzzy": null,
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-locacao-no-itap-a-parque-condominio-3015831563.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Itapoã",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO PARA LOCAÇÃO NO ITAPÕA PARQUE CONDOMÍNIO 44 QUADRA 402",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-02-conjunto-01-paranoa-3031171207.html": {
-   "area_m2": null,
-   "bairro": "Paranoá",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-02-conjunto-01-paranoa-3031171207.html"
-   ],
-   "data_publicacao": "2026-04-18",
-   "fuzzy": null,
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-02-conjunto-01-paranoa-3031171207.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Paranoá",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO PARA LOCAÇÃO QUADRA 02 CONJUNTO 01 PARANOÁ PARQUE -DF",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-04-conjunto-01-3020966228.html": {
-   "area_m2": 45,
-   "bairro": "Paranoá",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-04-conjunto-01-3020966228.html"
-   ],
-   "data_publicacao": "2025-10-27",
-   "fuzzy": "fz:1100|45|2|Paranoá",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-04-conjunto-01-3020966228.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Paranoá",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO PARA LOCAÇÃO QUADRA 04  CONJUNTO 01  PARANOÁ -DF",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-04-conjunto-01-paranoa-3034767994.html": {
-   "area_m2": null,
-   "bairro": "Paranoá",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-04-conjunto-01-paranoa-3034767994.html"
-   ],
-   "data_publicacao": "2026-05-06",
-   "fuzzy": null,
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-04-conjunto-01-paranoa-3034767994.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Paranoá",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO PARA LOCAÇÃO QUADRA 04 CONJUNTO 01 PARANOÁ  -DF",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-09-a-e-04-sobradinho-2986567946.html": {
-   "area_m2": 50,
-   "bairro": "Sobradinho",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-09-a-e-04-sobradinho-2986567946.html"
-   ],
-   "data_publicacao": "2026-09-02",
-   "fuzzy": "fz:1100|50|1|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-locacao-quadra-09-a-e-04-sobradinho-2986567946.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO PARA LOCAÇÃO QUADRA 09 A/E 04 SOBRADINHO DF",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-para-venda-na-quadra-17-cl-17-sobradinho-3026035383.html": {
-   "area_m2": 58,
-   "bairro": "Sobradinho",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-para-venda-na-quadra-17-cl-17-sobradinho-3026035383.html"
-   ],
-   "data_publicacao": "2026-01-21",
-   "fuzzy": "fz:1200|58|1|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-para-venda-na-quadra-17-cl-17-sobradinho-3026035383.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento para venda na quadra  17 CL 17 Sobradinho   -DF",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:imovelweb.com.br/propriedades/apartamento-paranoa-park-2-qts-reformado-bem-3044199176.html": {
    "area_m2": 47,
    "bairro": "Paranoá",
@@ -15324,107 +14533,6 @@
    "site": "ImovelWeb",
    "titulo": "Apartamento Paranoá Park 2 qts reformado bem localizado",
    "ultimo_visto": "2026-12-23"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-paranoa-parque-paranoa-3025413793.html": {
-   "area_m2": 60,
-   "bairro": "Paranoá",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-paranoa-parque-paranoa-3025413793.html"
-   ],
-   "data_publicacao": "2026-01-12",
-   "fuzzy": "fz:1000|60|2|Paranoá",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-paranoa-parque-paranoa-3025413793.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Paranoá",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento - Paranoá Parque (Paranoá)",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-setor-de-mans-es-de-sobradinho-2960915604.html": {
-   "area_m2": 60,
-   "bairro": "Setor De Mansões De Sobradinho",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-setor-de-mans-es-de-sobradinho-2960915604.html"
-   ],
-   "data_publicacao": "2025-09-24",
-   "fuzzy": "fz:1150|60|3|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-setor-de-mans-es-de-sobradinho-2960915604.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1150,
-   "preco_inicial": 1150,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 3,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "Apartamento - Setor de Mansões de Sobradinho",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/apartamento-taguatinga-sul-3042121106.html": {
-   "area_m2": 55,
-   "bairro": "Areal",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/apartamento-taguatinga-sul-3042121106.html",
-    "url:wimoveis.com.br/propriedades/apartamento-taguatinga-sul-3042121106.html"
-   ],
-   "data_publicacao": "2026-08-11",
-   "fuzzy": "fz:1100|55|2|Taguatinga",
-   "link": "https://www.imovelweb.com.br/propriedades/apartamento-taguatinga-sul-3042121106.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Taguatinga",
-   "site": "ImovelWeb",
-   "titulo": "APARTAMENTO - TAGUATINGA SUL",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/casa-com-1-dormitorio-para-alugar-75-m-por-r$-3040355380.html": {
-   "area_m2": 75,
-   "bairro": "Sobradinho",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/casa-com-1-dormitorio-para-alugar-75-m-por-r$-3040355380.html"
-   ],
-   "data_publicacao": "2026-09-10",
-   "fuzzy": "fz:600|75|1|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/casa-com-1-dormitorio-para-alugar-75-m-por-r$-3040355380.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 600,
-   "preco_inicial": 600,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "Casa com 1 dormitório para alugar, 75 m² por R$ 600/mês - Sobradinho - Sobradinho/DF",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/casa-para-aluguel-no-riacho-fundo-ii-2955754741.html": {
-   "area_m2": null,
-   "bairro": "Riacho Fundo II",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/casa-para-aluguel-no-riacho-fundo-ii-2955754741.html"
-   ],
-   "data_publicacao": "2026-09-16",
-   "fuzzy": null,
-   "link": "https://www.imovelweb.com.br/propriedades/casa-para-aluguel-no-riacho-fundo-ii-2955754741.html",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "ImovelWeb",
-   "titulo": "Casa para aluguel - no Riacho Fundo II",
-   "ultimo_visto": "2026-09-25"
   },
   "url:imovelweb.com.br/propriedades/casa-para-aluguel-riacho-fundo-ii-1-quarto-60-m-3045990167.html": {
    "area_m2": 60,
@@ -15519,128 +14627,6 @@
    "titulo": "CASA PARA LOCAÇÃO EM SOBRADINHO II",
    "ultimo_visto": "2026-12-23"
   },
-  "url:imovelweb.com.br/propriedades/casa-taguatinga-norte-taguatinga-3012164930.html": {
-   "area_m2": null,
-   "bairro": "Taguatinga Norte",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/casa-taguatinga-norte-taguatinga-3012164930.html"
-   ],
-   "data_publicacao": "2025-09-24",
-   "fuzzy": null,
-   "link": "https://www.imovelweb.com.br/propriedades/casa-taguatinga-norte-taguatinga-3012164930.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 900,
-   "preco_inicial": 900,
-   "primeiro_visto": "2026-09-25",
-   "quartos": null,
-   "regiao": "Taguatinga",
-   "site": "ImovelWeb",
-   "titulo": "Casa - Taguatinga Norte (Taguatinga)",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/condominio-bougainville-nascente-elevador-garagem-52-3046294483.html": {
-   "area_m2": 52,
-   "bairro": "Taguatinga Centro",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/condominio-bougainville-nascente-elevador-garagem-52-3046294483.html",
-    "url:wimoveis.com.br/propriedades/condominio-bougainville-nascente-elevador-garagem-52-3046294483.html"
-   ],
-   "data_publicacao": "2026-09-16",
-   "fuzzy": "fz:1200|52|2|Taguatinga",
-   "link": "https://www.imovelweb.com.br/propriedades/condominio-bougainville-nascente-elevador-garagem-52-3046294483.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Taguatinga",
-   "site": "ImovelWeb",
-   "titulo": "Condomínio Bougainville nascente elevador garagem 52 m² 02 quartos C 3 Taguatinga Centro Brasília DF",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/cse-08-apartamento-1-quarto-com-varanda-plantao-3029831921.html": {
-   "area_m2": 48,
-   "bairro": "Taguatinga Sul",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/cse-08-apartamento-1-quarto-com-varanda-plantao-3029831921.html"
-   ],
-   "data_publicacao": "2026-09-22",
-   "fuzzy": "fz:1100|48|1|Taguatinga",
-   "link": "https://www.imovelweb.com.br/propriedades/cse-08-apartamento-1-quarto-com-varanda-plantao-3029831921.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "ImovelWeb",
-   "titulo": "CSE 08 Apartamento 1 Quarto com Varanda – Plantão - 98191-4550",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/excelente-apartamento-na-qnl-14-com-01-quarto-e-2992393417.html": {
-   "area_m2": 50,
-   "bairro": "Taguatinga Norte",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/excelente-apartamento-na-qnl-14-com-01-quarto-e-2992393417.html"
-   ],
-   "data_publicacao": "2026-07-26",
-   "fuzzy": "fz:850|50|1|Taguatinga",
-   "link": "https://www.imovelweb.com.br/propriedades/excelente-apartamento-na-qnl-14-com-01-quarto-e-2992393417.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 850,
-   "preco_inicial": 850,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "ImovelWeb",
-   "titulo": "EXCELENTE APARTAMENTO NA QNL 14, COM 01 QUARTO E GARAGEM COBERTA.",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/imoveis-no-riacho-fundo-i-3043013923.html": {
-   "area_m2": 45,
-   "bairro": "Riacho Fundo I",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/imoveis-no-riacho-fundo-i-3043013923.html",
-    "url:casamineira.com.br/imovel/aluguel/apartamento-para-alugar-no-riacho-fundo-i-riacho-fundo-df/3043305084"
-   ],
-   "data_publicacao": "2026-09-24",
-   "fuzzy": "fz:1130|45|null|Riacho Fundo",
-   "link": "https://www.imovelweb.com.br/propriedades/imoveis-no-riacho-fundo-i-3043013923.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1130,
-   "preco_inicial": 1130,
-   "primeiro_visto": "2026-09-25",
-   "quartos": null,
-   "regiao": "Riacho Fundo",
-   "site": "ImovelWeb",
-   "titulo": "Imoveis - no Riacho Fundo I",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:imovelweb.com.br/propriedades/qms-3a-3046592295.html": {
-   "area_m2": 50,
-   "bairro": "Setor De Mansões De Sobradinho",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/qms-3a-3046592295.html"
-   ],
-   "data_publicacao": "2026-09-20",
-   "fuzzy": "fz:1100|50|2|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/qms-3a-3046592295.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "QMS 3A",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:imovelweb.com.br/propriedades/qn-07-qof-excelentes-apartamentos-de-2-quartos-!-3030575907.html": {
    "area_m2": 48,
    "bairro": "Riacho Fundo I",
@@ -15662,26 +14648,6 @@
    "site": "ImovelWeb",
    "titulo": "QN 07 QOF - Excelentes apartamentos de 2 quartos ! Primeira locação !",
    "ultimo_visto": "2026-10-28"
-  },
-  "url:imovelweb.com.br/propriedades/quadra-01-cl-17-apartamento-de-1-quarto-sobradinho.-2977891459.html": {
-   "area_m2": 45,
-   "bairro": "Sobradinho",
-   "chaves": [
-    "url:imovelweb.com.br/propriedades/quadra-01-cl-17-apartamento-de-1-quarto-sobradinho.-2977891459.html"
-   ],
-   "data_publicacao": "2026-09-08",
-   "fuzzy": "fz:800|45|1|Sobradinho",
-   "link": "https://www.imovelweb.com.br/propriedades/quadra-01-cl-17-apartamento-de-1-quarto-sobradinho.-2977891459.html",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 800,
-   "preco_inicial": 800,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Sobradinho",
-   "site": "ImovelWeb",
-   "titulo": "Quadra 01 CL 17 Apartamento de 1 quarto - Sobradinho.",
-   "ultimo_visto": "2026-09-25"
   },
   "url:loft.com.br/imovel/apartamento-engenho-velho-quadra-14-setor-habitacional-contagem-sobradinho-brasilia-2-quartos-60m2/zfv7xaxo": {
    "area_m2": 60,
@@ -15953,48 +14919,6 @@
    "titulo": "Apartamento para alugar em São Sebastião",
    "ultimo_visto": "2026-12-23"
   },
-  "url:quintoandar.com.br/imovel/895683804": {
-   "area_m2": 46,
-   "bairro": "Itapoã Park",
-   "chaves": [
-    "url:quintoandar.com.br/imovel/895683804",
-    "url:chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-df-brasilia-asa-norte-46m2-rs1199/id-46209782",
-    "url:casamineira.com.br/imovel/aluguel/apartamento-2-quartos-para-alugar-no-brasilia-df/3044300439"
-   ],
-   "data_publicacao": "2026-08-29",
-   "fuzzy": "fz:1199|46|2|Itapoã",
-   "link": "https://www.quintoandar.com.br/imovel/895683804",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1199,
-   "preco_inicial": 1199,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Itapoã",
-   "site": "QuintoAndar",
-   "titulo": "Alugar apartamento em Itapoã Park com 2 quartos.",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:quintoandar.com.br/imovel/895693758": {
-   "area_m2": 46,
-   "bairro": " Itapuã Parque",
-   "chaves": [
-    "url:quintoandar.com.br/imovel/895693758"
-   ],
-   "data_publicacao": "2026-08-29",
-   "fuzzy": "fz:1150|46|2|Itapoã",
-   "link": "https://www.quintoandar.com.br/imovel/895693758",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1150,
-   "preco_inicial": 1150,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Itapoã",
-   "site": "QuintoAndar",
-   "titulo": "Apartamento para alugar em Itapuã Parque, 2 quartos, aceita animais.",
-   "ultimo_visto": "2026-09-25"
-  },
   "url:quintoandar.com.br/imovel/895773057": {
    "area_m2": 50,
    "bairro": "Setor Habitacional Parque dos Ipes",
@@ -16152,46 +15076,6 @@
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em Riacho Fundo Ii - 1a Etapa",
    "ultimo_visto": "2026-12-10"
-  },
-  "url:wimoveis.com.br/propriedades/apartamento-de-01-quarto-eqnl-21-23-proximo-ao-jk-2995644310.html": {
-   "area_m2": 50,
-   "bairro": "Taguatinga Norte",
-   "chaves": [
-    "url:wimoveis.com.br/propriedades/apartamento-de-01-quarto-eqnl-21-23-proximo-ao-jk-2995644310.html"
-   ],
-   "data_publicacao": "2026-05-06",
-   "fuzzy": "fz:800|50|1|Taguatinga",
-   "link": "https://www.wimoveis.com.br/propriedades/apartamento-de-01-quarto-eqnl-21-23-proximo-ao-jk-2995644310.html",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 800,
-   "preco_inicial": 800,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "Wimoveis",
-   "titulo": "APARTAMENTO DE 01 QUARTO, EQNL 21/23 PROXIMO AO JK SHOPPING.",
-   "ultimo_visto": "2026-09-25"
-  },
-  "url:wimoveis.com.br/propriedades/apartamento-para-locacao-quadra-04-conjunto-01-paranoa-3034767994.html": {
-   "area_m2": null,
-   "bairro": "Paranoá",
-   "chaves": [
-    "url:wimoveis.com.br/propriedades/apartamento-para-locacao-quadra-04-conjunto-01-paranoa-3034767994.html"
-   ],
-   "data_publicacao": "2026-05-07",
-   "fuzzy": null,
-   "link": "https://www.wimoveis.com.br/propriedades/apartamento-para-locacao-quadra-04-conjunto-01-paranoa-3034767994.html",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Paranoá",
-   "site": "Wimoveis",
-   "titulo": "APARTAMENTO PARA LOCAÇÃO QUADRA 04 CONJUNTO 01 PARANOÁ  -DF",
-   "ultimo_visto": "2026-09-25"
   },
   "url:wimoveis.com.br/propriedades/sala-comercial-residencial-porcelanato-banheiro-3045074195.html": {
    "area_m2": 52,
@@ -16425,26 +15309,6 @@
    "site": "ZAP",
    "titulo": "",
    "ultimo_visto": "2026-11-18"
-  },
-  "zap:2840521150": {
-   "area_m2": 10000,
-   "bairro": "Asa Norte",
-   "chaves": [
-    "zap:2840521150"
-   ],
-   "data_publicacao": "2025-10-01",
-   "fuzzy": "fz:899|10000|10|Asa Norte",
-   "link": "https://www.zapimoveis.com.br/imovel/id-2840521150/",
-   "motivo": "lista_inicial",
-   "notificado": false,
-   "preco": 899,
-   "preco_inicial": 899,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 10,
-   "regiao": "Asa Norte",
-   "site": "ZAP",
-   "titulo": "Casa lago Corumba IV pra venda & locação",
-   "ultimo_visto": "2026-09-25"
   },
   "zap:2843915972": {
    "area_m2": 40,
