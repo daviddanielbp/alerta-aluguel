@@ -26,11 +26,11 @@
   },
   "ss_jb_a": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-24"
+   "ultimo_sucesso": "2026-12-25"
   },
   "ss_jb_b": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-24"
+   "ultimo_sucesso": "2026-12-25"
   },
   "zap_vivareal": {
    "primeiro_sucesso": "2026-09-25",
@@ -57,7 +57,7 @@
    "regiao": "São Sebastião",
    "site": "Chaves na Mão",
    "titulo": "Apartamento para Aluguel - São Sebastião, 1 Quarto,  54 m² - Brasília",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-df-brasilia-taguatinga-24m2-rs550/id-43821881": {
    "area_m2": null,
@@ -2305,7 +2305,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "ALUGA-SE APARTAMENTO - RESIDENCIAL OESTE | SÃO SEBASTIÃO/DF",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamento-setor-oeste-estrutural-1556524702": {
    "area_m2": null,
@@ -3018,26 +3018,6 @@
    "site": "OLX",
    "titulo": "Alugas",
    "ultimo_visto": "2026-12-03"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugasse-1538130409": {
-   "area_m2": null,
-   "bairro": "Taguatinga Norte (Taguatinga)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugasse-1538130409"
-   ],
-   "data_publicacao": "2026-09-23",
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugasse-1538130409",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 700,
-   "preco_inicial": 700,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "OLX",
-   "titulo": "Alugasse ",
-   "ultimo_visto": "2026-09-26"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugasse-apartamento-setor-leste-estrutural-1544577847": {
    "area_m2": null,
@@ -4325,26 +4305,6 @@
    "titulo": "Alugo apto 1 quarto ",
    "ultimo_visto": "2026-12-02"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-1538809044": {
-   "area_m2": null,
-   "bairro": "Setor de Mansões de Sobradinho",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-1538809044"
-   ],
-   "data_publicacao": "2026-09-25",
-   "dist_terminal_km": null,
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-1538809044",
-   "notificado": true,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-26",
-   "quartos": 2,
-   "regiao": "Sobradinho",
-   "site": "OLX",
-   "titulo": "Alugo apto ",
-   "ultimo_visto": "2026-09-26"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-2-quartos-avenida-aguas-claras-1549101031": {
    "area_m2": 53,
    "bairro": "Setor Habitacional Arniqueira (Águas Claras)",
@@ -4665,27 +4625,6 @@
    "titulo": "Alugo casa em Taguatinga sul.",
    "ultimo_visto": "2026-11-11"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-grande-em-sao-sebastiao-1538229987": {
-   "area_m2": 80,
-   "bairro": "Setor Residencial Oeste (São Sebastião)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-grande-em-sao-sebastiao-1538229987",
-    "id:olx:1538229987"
-   ],
-   "data_publicacao": "2026-09-23",
-   "fuzzy": "fz:1000|80|2|São Sebastião",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-grande-em-sao-sebastiao-1538229987",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "São Sebastião",
-   "site": "OLX",
-   "titulo": "Alugo Casa Grande em São Sebastião",
-   "ultimo_visto": "2026-09-26"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-na-estrutural-disponivel-em-janeiro-1557191490": {
    "area_m2": null,
    "bairro": "Taguatinga Norte (Taguatinga)",
@@ -4745,7 +4684,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Alugo casa no Vila Nova ?",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-casa-parte-de-cima-1543210070": {
    "area_m2": null,
@@ -6727,26 +6666,6 @@
    "titulo": "Apartamento 1 Quarto para Alugar no Paranoá - Quadra 12",
    "ultimo_visto": "2026-12-24"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-para-alugar-no-paranoa-quadra-7-1531013171": {
-   "area_m2": null,
-   "bairro": "Paranoá",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-para-alugar-no-paranoa-quadra-7-1531013171"
-   ],
-   "data_publicacao": "2026-08-31",
-   "dist_terminal_km": null,
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-para-alugar-no-paranoa-quadra-7-1531013171",
-   "notificado": true,
-   "preco": 790,
-   "preco_inicial": 790,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Paranoá",
-   "site": "OLX",
-   "titulo": "Apartamento 1 Quarto para Alugar no Paranoá - Quadra 7",
-   "ultimo_visto": "2026-09-26"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-para-locacao-guara-ii-brasilia-1536494919": {
    "area_m2": 45,
    "bairro": "Guará II",
@@ -8372,7 +8291,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Apartamento para aluguel, 2 quartos, Centro (São Sebastião) - Brasília/DF",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-aluguel-de-1-quarto-1-andar-1531853032": {
    "area_m2": 65,
@@ -9427,7 +9346,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Casa de 2 qtos novinha",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-de-2-quartos-para-aluguel-em-sao-francisco-r-700-00-1541659943": {
    "area_m2": 50,
@@ -9729,7 +9648,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "CASA PARA ALUGUEL NO RESIDENCIAL DO BOSQUE",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-para-locacao-quadra-301-setor-residencial-oeste-sao-sebastiao-df-valor-do-aluguel-1555552917": {
    "area_m2": 70,
@@ -10893,7 +10812,7 @@
    "regiao": "Jardim Botânico",
    "site": "OLX",
    "titulo": "Quadra 10 rua i casa 5 ",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/quarto-1555047821": {
    "area_m2": null,
@@ -12729,26 +12648,6 @@
    "site": "DFimóveis",
    "titulo": "EXCELENTE LOCALIZAÇÃO!",
    "ultimo_visto": "2026-10-07"
-  },
-  "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-taguatinga-sul-taguatinga-df-qsb-7-234910": {
-   "area_m2": 43,
-   "bairro": "TAGUATINGA SUL",
-   "chaves": [
-    "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-taguatinga-sul-taguatinga-df-qsb-7-234910"
-   ],
-   "data_publicacao": "2026-08-29",
-   "fuzzy": "fz:1100|43|1|Taguatinga",
-   "link": "https://www.dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-taguatinga-sul-taguatinga-df-qsb-7-234910",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1100,
-   "preco_inicial": 1100,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "DFimóveis",
-   "titulo": "Aluguel Apartamento 43 m²",
-   "ultimo_visto": "2026-09-26"
   },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-taguatinga-sul-taguatinga-df-qsd-55-1417268": {
    "area_m2": 41,
@@ -14984,7 +14883,7 @@
    "regiao": "São Sebastião",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em Joao Candido",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "url:quintoandar.com.br/imovel/895266408": {
    "area_m2": 47,
@@ -15020,7 +14919,7 @@
    "regiao": "São Sebastião",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em São Sebastião",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "url:quintoandar.com.br/imovel/895773057": {
    "area_m2": 50,
@@ -16922,7 +16821,7 @@
    "regiao": "São Sebastião",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-24"
+   "ultimo_visto": "2026-12-25"
   },
   "zap:2926227147": {
    "area_m2": 55,
