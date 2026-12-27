@@ -26,11 +26,11 @@
   },
   "ss_jb_a": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-26"
+   "ultimo_sucesso": "2026-12-27"
   },
   "ss_jb_b": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-26"
+   "ultimo_sucesso": "2026-12-27"
   },
   "zap_vivareal": {
    "primeiro_sucesso": "2026-09-25",
@@ -57,7 +57,7 @@
    "regiao": "São Sebastião",
    "site": "Chaves na Mão",
    "titulo": "Apartamento para Aluguel - São Sebastião, 1 Quarto,  54 m² - Brasília",
-   "ultimo_visto": "2026-12-26"
+   "ultimo_visto": "2026-12-27"
   },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-df-brasilia-taguatinga-24m2-rs550/id-43821881": {
    "area_m2": null,
@@ -3465,26 +3465,6 @@
    "titulo": "ALUGO APARTAMENTO DE 2 QUARTOS NO SETOR DE MANSÕES SOBRADINHO",
    "ultimo_visto": "2026-10-04"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-de-3-4com-suite-no-itapua-parque-1533697757": {
-   "area_m2": 60,
-   "bairro": "Itapoã Parque (Itapoã)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-de-3-4com-suite-no-itapua-parque-1533697757"
-   ],
-   "data_publicacao": "2026-09-09",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1000|60|3|Itapoã",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-de-3-4com-suite-no-itapua-parque-1533697757",
-   "notificado": true,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 3,
-   "regiao": "Itapoã",
-   "site": "OLX",
-   "titulo": "Alugo apartamento de 3/4com suíte, no Itapua parque",
-   "ultimo_visto": "2026-09-28"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-dois-quartos-no-itapoa-parque-1548546229": {
    "area_m2": 56,
    "bairro": "Itapoã Parque (Itapoã)",
@@ -6001,26 +5981,6 @@
    "titulo": "Aluguel de espaço para profissional de estética ",
    "ultimo_visto": "2026-12-26"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-de-otimo-apartamento-na-qc-01-do-rf-2-1522059481": {
-   "area_m2": 60,
-   "bairro": "Riacho Fundo II",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-de-otimo-apartamento-na-qc-01-do-rf-2-1522059481"
-   ],
-   "data_publicacao": "2026-07-29",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1150|60|2|Riacho Fundo",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-de-otimo-apartamento-na-qc-01-do-rf-2-1522059481",
-   "notificado": true,
-   "preco": 1150,
-   "preco_inicial": 1150,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "OLX",
-   "titulo": "Aluguel de Ótimo Apartamento na QC 01  do RF 2",
-   "ultimo_visto": "2026-09-28"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-itapoa-park-1562286956": {
    "area_m2": null,
    "bairro": "Itapoã Parque (Itapoã)",
@@ -8232,7 +8192,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Apartamento para aluguel, 2 quartos, Centro (São Sebastião) - Brasília/DF",
-   "ultimo_visto": "2026-12-26"
+   "ultimo_visto": "2026-12-27"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-aluguel-de-1-quarto-1-andar-1531853032": {
    "area_m2": 65,
@@ -9156,26 +9116,6 @@
    "site": "OLX",
    "titulo": "Casa 2 quartos para Locação Del Lago II (Itapoã), Brasília",
    "ultimo_visto": "2026-12-18"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-2-quartos-segura-1539444244": {
-   "area_m2": 112,
-   "bairro": "Riacho Fundo II",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-2-quartos-segura-1539444244"
-   ],
-   "data_publicacao": "2026-09-28",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1200|112|2|Riacho Fundo",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-2-quartos-segura-1539444244",
-   "notificado": true,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-28",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "OLX",
-   "titulo": "Casa 2 quartos segura",
-   "ultimo_visto": "2026-09-28"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-alugar-joao-candido-sao-sebastiao-df-1541627749": {
    "area_m2": null,
@@ -10753,7 +10693,7 @@
    "regiao": "Jardim Botânico",
    "site": "OLX",
    "titulo": "Quadra 10 rua i casa 5 ",
-   "ultimo_visto": "2026-12-26"
+   "ultimo_visto": "2026-12-27"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/quarto-1555047821": {
    "area_m2": null,
@@ -11839,46 +11779,6 @@
    "site": "DFimóveis",
    "titulo": "Qs 07 Praça 200 Lote 01 Apto 103 Ed Alice- Proximo QS 07 PRAÇA 200 LOTE 01 APTO 103 ED ALICE-PROXIMO A CATOLICA ( VISITA",
    "ultimo_visto": "2026-12-07"
-  },
-  "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-grande-colorado-sobradinho-df-condominio-jardim-europa-ii-1107337": {
-   "area_m2": 48,
-   "bairro": "GRANDE COLORADO",
-   "chaves": [
-    "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-grande-colorado-sobradinho-df-condominio-jardim-europa-ii-1107337"
-   ],
-   "data_publicacao": "2025-02-04",
-   "fuzzy": "fz:850|48|1|Grande Colorado",
-   "link": "https://www.dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-grande-colorado-sobradinho-df-condominio-jardim-europa-ii-1107337",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 850,
-   "preco_inicial": 850,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Grande Colorado",
-   "site": "DFimóveis",
-   "titulo": "EXCELENTE APARTAMENTO DE 01 SEM A MOBÍLIA NO ED DARWIM GRANDE COLORADO!",
-   "ultimo_visto": "2026-09-28"
-  },
-  "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-grande-colorado-sobradinho-df-condominio-jardim-europa-ii-1445232": {
-   "area_m2": 45,
-   "bairro": "GRANDE COLORADO",
-   "chaves": [
-    "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-grande-colorado-sobradinho-df-condominio-jardim-europa-ii-1445232"
-   ],
-   "data_publicacao": "2026-09-21",
-   "fuzzy": "fz:950|45|1|Grande Colorado",
-   "link": "https://www.dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-grande-colorado-sobradinho-df-condominio-jardim-europa-ii-1445232",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 950,
-   "preco_inicial": 950,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Grande Colorado",
-   "site": "DFimóveis",
-   "titulo": "Ed Eloin",
-   "ultimo_visto": "2026-09-28"
   },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-guara-ii-guara-df-qe-40-1401591": {
    "area_m2": 50,
@@ -14829,7 +14729,7 @@
    "regiao": "São Sebastião",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em Joao Candido",
-   "ultimo_visto": "2026-12-26"
+   "ultimo_visto": "2026-12-27"
   },
   "url:quintoandar.com.br/imovel/895266408": {
    "area_m2": 47,
@@ -14865,7 +14765,7 @@
    "regiao": "São Sebastião",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em São Sebastião",
-   "ultimo_visto": "2026-12-26"
+   "ultimo_visto": "2026-12-27"
   },
   "url:quintoandar.com.br/imovel/895773057": {
    "area_m2": 50,
@@ -15500,27 +15400,6 @@
    "site": "ZAP",
    "titulo": "",
    "ultimo_visto": "2026-11-18"
-  },
-  "zap:2886025397": {
-   "area_m2": 43,
-   "bairro": "Itapoã Parque",
-   "chaves": [
-    "zap:2886025397",
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-para-locacao-itapoa-parque-itapoa-brasilia-1501241033"
-   ],
-   "data_publicacao": "2026-05-11",
-   "fuzzy": "fz:850|43|2|Itapoã",
-   "link": "https://www.zapimoveis.com.br/imovel/id-2886025397/",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 850,
-   "preco_inicial": 850,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Itapoã",
-   "site": "ZAP",
-   "titulo": "Apartamento 2 quartos para Locação Itapoã Parque (Itapoã), Brasília",
-   "ultimo_visto": "2026-09-28"
   },
   "zap:2889453876": {
    "area_m2": 69,
@@ -16754,7 +16633,7 @@
    "regiao": "São Sebastião",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-26"
+   "ultimo_visto": "2026-12-27"
   },
   "zap:2926227147": {
    "area_m2": 55,
