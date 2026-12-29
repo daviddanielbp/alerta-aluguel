@@ -2041,26 +2041,6 @@
    "titulo": "ALUGA-SE APARTAMENTO DE 2 QUARTOS - CIDADE ESTRUTURAL",
    "ultimo_visto": "2026-11-20"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamento-de-2-quartos-de-frente-segundo-andar-1538211964": {
-   "area_m2": 50,
-   "bairro": "Riacho Fundo II",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamento-de-2-quartos-de-frente-segundo-andar-1538211964"
-   ],
-   "data_publicacao": "2026-09-23",
-   "fuzzy": "fz:1080|50|2|Riacho Fundo",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamento-de-2-quartos-de-frente-segundo-andar-1538211964",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1080,
-   "preco_inicial": 1080,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "OLX",
-   "titulo": "Aluga-se apartamento de 2 quartos de frente segundo andar ",
-   "ultimo_visto": "2026-09-30"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-apartamento-de-2-quartos-no-riacho-fundo-2-chama-no-whatsapp-1552736716": {
    "area_m2": null,
    "bairro": "Riacho Fundo II",
@@ -5768,26 +5748,6 @@
    "titulo": "Aluguel casa Sobradinho-DF somente zap e este número ! Não tem outro número p contato!",
    "ultimo_visto": "2026-12-21"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-casa-terrea-1532886446": {
-   "area_m2": null,
-   "bairro": "Guará II",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-casa-terrea-1532886446"
-   ],
-   "data_publicacao": "2026-09-05",
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-casa-terrea-1532886446",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 800,
-   "preco_inicial": 800,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Guará",
-   "site": "OLX",
-   "titulo": "Aluguel casa térrea",
-   "ultimo_visto": "2026-09-30"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-casa-vila-rabelo-01-1533210297": {
    "area_m2": null,
    "bairro": "Sobradinho",
@@ -9156,26 +9116,6 @@
    "titulo": "Candangolandia, 1 e 2 quartos ",
    "ultimo_visto": "2026-11-05"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-1-quarto-para-locacao-candangolandia-brasilia-1468176343": {
-   "area_m2": 45,
-   "bairro": "Candangolândia",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-1-quarto-para-locacao-candangolandia-brasilia-1468176343"
-   ],
-   "data_publicacao": "2026-01-10",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:800|45|1|Candangolândia",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-1-quarto-para-locacao-candangolandia-brasilia-1468176343",
-   "notificado": true,
-   "preco": 800,
-   "preco_inicial": 800,
-   "primeiro_visto": "2026-09-30",
-   "quartos": 1,
-   "regiao": "Candangolândia",
-   "site": "OLX",
-   "titulo": "Casa 1 quarto para Locação Candangolândia, Brasília",
-   "ultimo_visto": "2026-09-30"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/casa-2-quartos-para-locacao-del-lago-ii-itapoa-brasilia-1553898681": {
    "area_m2": 64,
    "bairro": "Del Lago II (Itapoã)",
@@ -10351,27 +10291,6 @@
    "site": "OLX",
    "titulo": "Núcleo Bandeirante apartamento 01 quarto com vista ampla",
    "ultimo_visto": "2026-11-05"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/oportiunidade-cse-05-apto-2qts-s-condominio-1538537312": {
-   "area_m2": 48,
-   "bairro": "Taguatinga Sul (Taguatinga)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/oportiunidade-cse-05-apto-2qts-s-condominio-1538537312",
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/reservado-oportiunidade-cse-05-apto-2qts-s-condominio-1538537312"
-   ],
-   "data_publicacao": "2026-09-24",
-   "fuzzy": "fz:1050|48|2|Taguatinga",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/oportiunidade-cse-05-apto-2qts-s-condominio-1538537312",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1050,
-   "preco_inicial": 1050,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Taguatinga",
-   "site": "OLX",
-   "titulo": "Oportiunidade - CSE 05 Apto 2qts s/ condominio",
-   "ultimo_visto": "2026-09-30"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/oportunidade-de-locacao-apto-itapoa-del-lago-2-1560942771": {
    "area_m2": 60,
@@ -11872,26 +11791,6 @@
    "titulo": "Apartamento 1 quartos para Locação Guará II, Brasília",
    "ultimo_visto": "2026-12-28"
   },
-  "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-guara-ii-guara-df-qe-40-conjunto-j-1449731": {
-   "area_m2": 50,
-   "bairro": "GUARA II",
-   "chaves": [
-    "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-guara-ii-guara-df-qe-40-conjunto-j-1449731"
-   ],
-   "data_publicacao": "2026-09-29",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1200|50|1|Guará",
-   "link": "https://www.dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-guara-ii-guara-df-qe-40-conjunto-j-1449731",
-   "notificado": true,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-29",
-   "quartos": 1,
-   "regiao": "Guará",
-   "site": "DFimóveis",
-   "titulo": "Aluguel Apartamento 50 m²",
-   "ultimo_visto": "2026-09-30"
-  },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-guara-ii-guara-df-qe-40-conjunto-q-1446865": {
    "area_m2": 40,
    "bairro": "GUARA II",
@@ -12030,26 +11929,6 @@
    "site": "DFimóveis",
    "titulo": "APARTAMENTO PARA LOCAÇÃO NA CLN7 DO RIACHO FUNDO I",
    "ultimo_visto": "2026-10-07"
-  },
-  "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-riacho-fundo-riacho-fundo-df-cln-7-bloco-f-1444404": {
-   "area_m2": 60,
-   "bairro": "RIACHO FUNDO",
-   "chaves": [
-    "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-riacho-fundo-riacho-fundo-df-cln-7-bloco-f-1444404"
-   ],
-   "data_publicacao": "2026-09-18",
-   "fuzzy": "fz:1200|60|1|Riacho Fundo",
-   "link": "https://www.dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-riacho-fundo-riacho-fundo-df-cln-7-bloco-f-1444404",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Riacho Fundo",
-   "site": "DFimóveis",
-   "titulo": "Próximo ao Terminal Rodoviário!",
-   "ultimo_visto": "2026-09-30"
   },
   "url:dfimoveis.com.br/imovel/apartamento-1-quarto-aluguel-riacho-fundo-riacho-fundo-df-qn-1-conjunto-1-1092255": {
    "area_m2": 50,
@@ -14162,26 +14041,6 @@
    "site": "DFimóveis",
    "titulo": "Casa de 2 quartos no Setor de Mansões",
    "ultimo_visto": "2026-12-16"
-  },
-  "url:dfimoveis.com.br/imovel/casa-2-quartos-aluguel-taguatinga-norte-taguatinga-df-qnl-13-1030379": {
-   "area_m2": 70,
-   "bairro": "TAGUATINGA NORTE",
-   "chaves": [
-    "url:dfimoveis.com.br/imovel/casa-2-quartos-aluguel-taguatinga-norte-taguatinga-df-qnl-13-1030379"
-   ],
-   "data_publicacao": "2024-08-28",
-   "fuzzy": "fz:1200|70|2|Taguatinga",
-   "link": "https://www.dfimoveis.com.br/imovel/casa-2-quartos-aluguel-taguatinga-norte-taguatinga-df-qnl-13-1030379",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Taguatinga",
-   "site": "DFimóveis",
-   "titulo": "QNL 13 CONJUNTO G CASA 03 FRENTE QNL 13 - Casa com 2 dormitórios para alugar, 70 m² por R$ 1.200/mês - Taguatinga Norte ",
-   "ultimo_visto": "2026-09-30"
   },
   "url:dfimoveis.com.br/imovel/casa-2-quartos-aluguel-taguatinga-norte-taguatinga-df-qnm-36-conjunto-e2-1438018": {
    "area_m2": 50,
