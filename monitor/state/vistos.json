@@ -26,11 +26,11 @@
   },
   "ss_jb_a": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-29"
+   "ultimo_sucesso": "2026-12-30"
   },
   "ss_jb_b": {
    "primeiro_sucesso": "2026-09-25",
-   "ultimo_sucesso": "2026-12-29"
+   "ultimo_sucesso": "2026-12-30"
   },
   "zap_vivareal": {
    "primeiro_sucesso": "2026-09-25",
@@ -57,7 +57,7 @@
    "regiao": "São Sebastião",
    "site": "Chaves na Mão",
    "titulo": "Apartamento para Aluguel - São Sebastião, 1 Quarto,  54 m² - Brasília",
-   "ultimo_visto": "2026-12-29"
+   "ultimo_visto": "2026-12-30"
   },
   "url:chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-df-brasilia-taguatinga-24m2-rs550/id-43821881": {
    "area_m2": null,
@@ -2590,26 +2590,6 @@
    "titulo": "Aluga-se apto no Polo de Modas do Guará ",
    "ultimo_visto": "2026-11-08"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-02-quartos-qnm-36-setor-m-norte-1520165307": {
-   "area_m2": null,
-   "bairro": "Taguatinga Norte (Taguatinga)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-02-quartos-qnm-36-setor-m-norte-1520165307"
-   ],
-   "data_publicacao": "2026-09-25",
-   "dist_terminal_km": null,
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-02-quartos-qnm-36-setor-m-norte-1520165307",
-   "notificado": true,
-   "preco": 1150,
-   "preco_inicial": 1150,
-   "primeiro_visto": "2026-09-26",
-   "quartos": 2,
-   "regiao": "Taguatinga",
-   "site": "OLX",
-   "titulo": "ALUGA - SE CASA 02 QUARTOS QNM 36  SETOR M NORTE ",
-   "ultimo_visto": "2026-10-01"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-2-quartos-1549881831": {
    "area_m2": null,
    "bairro": "Riacho Fundo II",
@@ -3447,26 +3427,6 @@
    "titulo": "Alugo apartamento 2 quartos QE 40 Guará",
    "ultimo_visto": "2026-10-08"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-candangolandia-1538119418": {
-   "area_m2": null,
-   "bairro": "Candangolândia",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-candangolandia-1538119418"
-   ],
-   "data_publicacao": "2026-09-23",
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-candangolandia-1538119418",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1150,
-   "preco_inicial": 1150,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Candangolândia",
-   "site": "OLX",
-   "titulo": "Alugo Apartamento Candangolândia ",
-   "ultimo_visto": "2026-10-01"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-de-1-quarto-proximo-a-estacao-de-metro-de-aguas-claras-1563868097": {
    "area_m2": null,
    "bairro": "Setor Habitacional Arniqueira (Águas Claras)",
@@ -3607,26 +3567,6 @@
    "site": "OLX",
    "titulo": "Alugo apartamento Itapoã Parque",
    "ultimo_visto": "2026-10-07"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-itapoa-parque-1540248860": {
-   "area_m2": null,
-   "bairro": "Itapoã Parque (Itapoã)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-itapoa-parque-1540248860"
-   ],
-   "data_publicacao": "2026-09-30",
-   "dist_terminal_km": null,
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-itapoa-parque-1540248860",
-   "notificado": true,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-30",
-   "quartos": 2,
-   "regiao": "Itapoã",
-   "site": "OLX",
-   "titulo": "Alugo Apartamento Itapoa Parque ",
-   "ultimo_visto": "2026-10-01"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apartamento-itapoa-parque-1542123231": {
    "area_m2": null,
@@ -4268,26 +4208,6 @@
    "site": "OLX",
    "titulo": "ALUGO APTO 01 RIACHO FUNDO 1 QN 09",
    "ultimo_visto": "2026-10-29"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-02-qts-r-1000-reais-riacho-fundo1-avenida-sucupira-1539264493": {
-   "area_m2": 45,
-   "bairro": "Riacho Fundo I",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-02-qts-r-1000-reais-riacho-fundo1-avenida-sucupira-1539264493"
-   ],
-   "data_publicacao": "2026-09-27",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1000|45|2|Riacho Fundo",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-02-qts-r-1000-reais-riacho-fundo1-avenida-sucupira-1539264493",
-   "notificado": true,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-27",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "OLX",
-   "titulo": "Alugo apto 02 qts,R$1000 reais Riacho Fundo1, avenida sucupira ",
-   "ultimo_visto": "2026-10-01"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-apto-1-qt-guara-2-1545969675": {
    "area_m2": 40,
@@ -5001,26 +4921,6 @@
    "site": "OLX",
    "titulo": "Alugo no Paranoá parque ",
    "ultimo_visto": "2026-11-10"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-no-riacho-fundo-1-1534145697": {
-   "area_m2": 45,
-   "bairro": "Riacho Fundo I",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-no-riacho-fundo-1-1534145697"
-   ],
-   "data_publicacao": "2026-09-10",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1200|45|2|Riacho Fundo",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-no-riacho-fundo-1-1534145697",
-   "notificado": true,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "OLX",
-   "titulo": "Alugo no Riacho Fundo 1 ",
-   "ultimo_visto": "2026-10-01"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/alugo-otimo-apartamento-ade-riacho-fundo-1-1552811228": {
    "area_m2": 57,
@@ -6088,26 +5988,6 @@
    "titulo": "Aluguel na Vicente Pires",
    "ultimo_visto": "2026-12-23"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-paranoa-parque-1539704308": {
-   "area_m2": 46,
-   "bairro": "Paranoá Parque (Paranoá)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-paranoa-parque-1539704308"
-   ],
-   "data_publicacao": "2026-09-28",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:900|46|2|Paranoá",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-paranoa-parque-1539704308",
-   "notificado": true,
-   "preco": 900,
-   "preco_inicial": 900,
-   "primeiro_visto": "2026-09-29",
-   "quartos": 2,
-   "regiao": "Paranoá",
-   "site": "OLX",
-   "titulo": "Aluguel Paranoa Parque ",
-   "ultimo_visto": "2026-10-01"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluguel-paranoa-parque-1541261413": {
    "area_m2": 54,
    "bairro": "Paranoá Parque (Paranoá)",
@@ -6554,26 +6434,6 @@
    "titulo": "Apartamento 1 quarto Bairro São José",
    "ultimo_visto": "2026-10-05"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-cidade-estrutural-r-990-00-1535373014": {
-   "area_m2": 50,
-   "bairro": "Setor Leste (Vila Estrutural)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-cidade-estrutural-r-990-00-1535373014"
-   ],
-   "data_publicacao": "2026-09-24",
-   "fuzzy": "fz:990|50|1|Estrutural",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-cidade-estrutural-r-990-00-1535373014",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 990,
-   "preco_inicial": 990,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Estrutural",
-   "site": "OLX",
-   "titulo": "Apartamento 1 Quarto | Cidade Estrutural | R$990,00!!!",
-   "ultimo_visto": "2026-10-01"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1-quarto-condominio-boa-sorte-1557459510": {
    "area_m2": 40,
    "bairro": "Setor Habitacional Contagem (Sobradinho)",
@@ -6736,26 +6596,6 @@
    "site": "OLX",
    "titulo": "Apartamento 1 Quarto Suite e 1 Quarto Pequeno Com Garagem Taguatinga Norte QNG 18",
    "ultimo_visto": "2026-12-23"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1523184775": {
-   "area_m2": null,
-   "bairro": "Guará II",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1523184775"
-   ],
-   "data_publicacao": "2026-08-02",
-   "dist_terminal_km": null,
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1523184775",
-   "notificado": true,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Guará",
-   "site": "OLX",
-   "titulo": "Apartamento ",
-   "ultimo_visto": "2026-10-01"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-1523980662": {
    "area_m2": null,
@@ -7559,26 +7399,6 @@
    "titulo": "APARTAMENTO DE 01 QT, BEM LOCALIZADO",
    "ultimo_visto": "2026-12-17"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-01-quarto-na-qn-14c-1529716919": {
-   "area_m2": 60,
-   "bairro": "Riacho Fundo II",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-01-quarto-na-qn-14c-1529716919"
-   ],
-   "data_publicacao": "2026-08-26",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:892|60|1|Riacho Fundo",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-01-quarto-na-qn-14c-1529716919",
-   "notificado": true,
-   "preco": 892,
-   "preco_inicial": 892,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Riacho Fundo",
-   "site": "OLX",
-   "titulo": "APARTAMENTO DE 01 QUARTO  NA QN 14C ",
-   "ultimo_visto": "2026-10-01"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-de-01-quarto-na-qn-14c-1540617612": {
    "area_m2": 60,
    "bairro": "Riacho Fundo II",
@@ -8279,7 +8099,7 @@
    "regiao": "São Sebastião",
    "site": "OLX",
    "titulo": "Apartamento para aluguel, 2 quartos, Centro (São Sebastião) - Brasília/DF",
-   "ultimo_visto": "2026-12-29"
+   "ultimo_visto": "2026-12-30"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-para-aluguel-de-1-quarto-1-andar-1531853032": {
    "area_m2": 65,
@@ -10104,26 +9924,6 @@
    "titulo": "Imóvel para aluguel tem 65 metros quadrados com 2 quartos em Taguatinga Norte - Brasília -",
    "ultimo_visto": "2026-10-21"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/itapoa-parque-aluguel-1539870768": {
-   "area_m2": null,
-   "bairro": "Itapoã Parque (Itapoã)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/itapoa-parque-aluguel-1539870768"
-   ],
-   "data_publicacao": "2026-09-29",
-   "dist_terminal_km": null,
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/itapoa-parque-aluguel-1539870768",
-   "notificado": true,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-29",
-   "quartos": 2,
-   "regiao": "Itapoã",
-   "site": "OLX",
-   "titulo": "Itapoã parque aluguel ",
-   "ultimo_visto": "2026-10-01"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/kitinet-1554305124": {
    "area_m2": 50,
    "bairro": "Taguatinga Norte (Taguatinga)",
@@ -10719,7 +10519,7 @@
    "regiao": "Jardim Botânico",
    "site": "OLX",
    "titulo": "Quadra 10 rua i casa 5 ",
-   "ultimo_visto": "2026-12-29"
+   "ultimo_visto": "2026-12-30"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/quarto-1555047821": {
    "area_m2": null,
@@ -11104,26 +10904,6 @@
    "site": "OLX",
    "titulo": " * telefone",
    "ultimo_visto": "2026-12-29"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/um-otimo-apartamento-falar-comigo-atraves-do-whatsapp-1524279862": {
-   "area_m2": 48,
-   "bairro": "Paranoá Parque (Paranoá)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/um-otimo-apartamento-falar-comigo-atraves-do-whatsapp-1524279862"
-   ],
-   "data_publicacao": "2026-08-06",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:600|48|2|Paranoá",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/um-otimo-apartamento-falar-comigo-atraves-do-whatsapp-1524279862",
-   "notificado": true,
-   "preco": 600,
-   "preco_inicial": 600,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Paranoá",
-   "site": "OLX",
-   "titulo": "Um ótimo apartamento falar comigo através do WhatsApp *",
-   "ultimo_visto": "2026-10-01"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/vende-se-1551044288": {
    "area_m2": null,
@@ -13401,28 +13181,6 @@
    "titulo": "APARTAMENTO COM GARAGEM CONDOMINIO FECHADO",
    "ultimo_visto": "2026-10-07"
   },
-  "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-ii-riacho-fundo-df-qs-27-conjunto-4-1412145": {
-   "area_m2": 50,
-   "bairro": "RIACHO FUNDO II",
-   "chaves": [
-    "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-ii-riacho-fundo-df-qs-27-conjunto-4-1412145",
-    "url:imovelweb.com.br/propriedades/qs-27-riacho-fundo-ii-2-quartos-escritorio-3042856616.html",
-    "url:loft.com.br/imovel/apartamento-qs-27-conjunto-4-riacho-fundo-ii-brasilia-2-quartos-50m2/80rjrjk1"
-   ],
-   "data_publicacao": "2026-08-20",
-   "fuzzy": "fz:900|50|2|Riacho Fundo",
-   "link": "https://www.dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-ii-riacho-fundo-df-qs-27-conjunto-4-1412145",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 900,
-   "preco_inicial": 900,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Riacho Fundo",
-   "site": "DFimóveis",
-   "titulo": "QS 27 | Riacho Fundo II | 2 Quartos + Escritório | Nascente | Vista Livre | 1 Vaga",
-   "ultimo_visto": "2026-10-01"
-  },
   "url:dfimoveis.com.br/imovel/apartamento-2-quartos-aluguel-riacho-fundo-riacho-fundo-df-qn-5-conjunto-9-1423507": {
    "area_m2": 46,
    "bairro": "RIACHO FUNDO",
@@ -14746,7 +14504,7 @@
    "regiao": "São Sebastião",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em Joao Candido",
-   "ultimo_visto": "2026-12-29"
+   "ultimo_visto": "2026-12-30"
   },
   "url:quintoandar.com.br/imovel/895266408": {
    "area_m2": 47,
@@ -14782,7 +14540,7 @@
    "regiao": "São Sebastião",
    "site": "QuintoAndar",
    "titulo": "Apartamento para alugar em São Sebastião",
-   "ultimo_visto": "2026-12-29"
+   "ultimo_visto": "2026-12-30"
   },
   "url:quintoandar.com.br/imovel/895773057": {
    "area_m2": 50,
@@ -16650,7 +16408,7 @@
    "regiao": "São Sebastião",
    "site": "ZAP",
    "titulo": "",
-   "ultimo_visto": "2026-12-29"
+   "ultimo_visto": "2026-12-30"
   },
   "zap:2926227147": {
    "area_m2": 55,
