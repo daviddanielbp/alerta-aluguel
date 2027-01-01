@@ -2757,26 +2757,6 @@
    "titulo": "Aluga-se casa duplex 2 quartos.",
    "ultimo_visto": "2026-12-18"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-na-26-de-setembro-1523715593": {
-   "area_m2": null,
-   "bairro": "Taguatinga Norte (Taguatinga)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-na-26-de-setembro-1523715593"
-   ],
-   "data_publicacao": "2026-08-04",
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-na-26-de-setembro-1523715593",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1000,
-   "preco_inicial": 1000,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 1,
-   "regiao": "Taguatinga",
-   "site": "OLX",
-   "titulo": "Aluga-se casa na 26 de setembro ",
-   "ultimo_visto": "2026-10-03"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-casa-na-qs-11-areal-1532534575": {
    "area_m2": null,
    "bairro": "Areal (Águas Claras)",
@@ -2937,27 +2917,6 @@
    "site": "OLX",
    "titulo": "Aluga-se parte debaixo sobrado",
    "ultimo_visto": "2026-12-04"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-um-apartamento-1523558583": {
-   "area_m2": null,
-   "bairro": "Setor Residencial Oeste (São Sebastião)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-um-apartamento-1523558583",
-    "id:olx:1523558583"
-   ],
-   "data_publicacao": "2026-08-03",
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-um-apartamento-1523558583",
-   "motivo": "seed",
-   "notificado": false,
-   "preco": 1200,
-   "preco_inicial": 1200,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "São Sebastião",
-   "site": "OLX",
-   "titulo": "Aluga-se um apartamento",
-   "ultimo_visto": "2026-10-03"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/aluga-se-um-excelente-apart-de-01-quarto-na-ade-conj-23-de-aguas-claras-proximo-a-costa-at-1564912795": {
    "area_m2": 43,
@@ -6741,26 +6700,6 @@
    "titulo": "Apartamento 2 quartos ",
    "ultimo_visto": "2026-10-21"
   },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-com-varanda-ade-riacho-fundo-1-1540583883": {
-   "area_m2": 57,
-   "bairro": "Área de Desenvolvimento Econômico (Águas Claras)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-com-varanda-ade-riacho-fundo-1-1540583883"
-   ],
-   "data_publicacao": "2026-10-01",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1180|57|2|Águas Claras",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-com-varanda-ade-riacho-fundo-1-1540583883",
-   "notificado": true,
-   "preco": 1180,
-   "preco_inicial": 1180,
-   "primeiro_visto": "2026-10-02",
-   "quartos": 2,
-   "regiao": "Águas Claras",
-   "site": "OLX",
-   "titulo": "Apartamento 2 Quartos com Varanda - ADE Riacho Fundo 1",
-   "ultimo_visto": "2026-10-03"
-  },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-cozinha-e-area-de-servico-com-armario-planejado-1553323951": {
    "area_m2": null,
    "bairro": "Residencial Vitória (São Sebastião)",
@@ -7223,26 +7162,6 @@
    "site": "OLX",
    "titulo": "Apartamento 2 quartos setor primavera Taguatinga Sul ",
    "ultimo_visto": "2026-12-03"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-terreo-setor-primavera-1523683323": {
-   "area_m2": null,
-   "bairro": "Taguatinga Sul (Taguatinga)",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-terreo-setor-primavera-1523683323"
-   ],
-   "data_publicacao": "2026-08-04",
-   "dist_terminal_km": null,
-   "fuzzy": null,
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-2-quartos-terreo-setor-primavera-1523683323",
-   "notificado": true,
-   "preco": 1090,
-   "preco_inicial": 1090,
-   "primeiro_visto": "2026-09-25",
-   "quartos": 2,
-   "regiao": "Taguatinga",
-   "site": "OLX",
-   "titulo": "Apartamento 2 quartos térreo setor primavera ",
-   "ultimo_visto": "2026-10-03"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-3-quartos-para-locacao-itapoa-parque-itapoa-brasilia-1540760517": {
    "area_m2": 59,
@@ -8380,26 +8299,6 @@
    "site": "OLX",
    "titulo": "Apartamento QSC 19",
    "ultimo_visto": "2026-10-30"
-  },
-  "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-reformado-dois-quartos-na-qe-40-guara-ii-1540886488": {
-   "area_m2": 50,
-   "bairro": "Guará II",
-   "chaves": [
-    "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-reformado-dois-quartos-na-qe-40-guara-ii-1540886488"
-   ],
-   "data_publicacao": "2026-10-02",
-   "dist_terminal_km": null,
-   "fuzzy": "fz:1060|50|2|Guará",
-   "link": "https://df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-reformado-dois-quartos-na-qe-40-guara-ii-1540886488",
-   "notificado": true,
-   "preco": 1060,
-   "preco_inicial": 1060,
-   "primeiro_visto": "2026-10-03",
-   "quartos": 2,
-   "regiao": "Guará",
-   "site": "OLX",
-   "titulo": "Apartamento reformado, dois quartos na QE 40 - Guará II",
-   "ultimo_visto": "2026-10-03"
   },
   "url:df.olx.com.br/distrito-federal-e-regiao/imoveis/apartamento-residencial-2-quartos-para-locacao-aguas-claras-ade-conjunto-08-1536557266": {
    "area_m2": 42,
